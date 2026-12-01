@@ -14,7 +14,7 @@ from jackdaw.env import (
     sparse_reward,
 )
 
-from joker_features import JokerPreferenceReward
+from joker_features import JokerPreferenceReward, RewardComponentTracker
 
 
 REWARD_FUNCTIONS: dict[str, Callable[..., float]] = {
@@ -51,12 +51,15 @@ def make_env(
         enabled = bool(preference.pop("enabled", False))
         if enabled:
             reward_fn = JokerPreferenceReward(reward_fn, **preference)
+        else:
+            reward_fn = RewardComponentTracker(reward_fn)
     else:
         try:
             reward_fn = REWARD_FUNCTIONS[reward_name]
         except KeyError as exc:
             choices = ", ".join(sorted((*REWARD_FUNCTIONS, "shaped")))
             raise ValueError(f"Unknown reward {reward_name!r}; choose from {choices}") from exc
+        reward_fn = RewardComponentTracker(reward_fn)
 
     return BalatroGymnasiumEnv(
         adapter_factory=DirectAdapter,

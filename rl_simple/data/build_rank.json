@@ -1,0 +1,14 @@
+{
+ "rows": 790,
+ "states": 79,
+ "spearman_overall": 0.6683,
+ "spearman_within_state": 0.7241,
+ "top1_model": 0.5316,
+ "top1_heuristic_price": 0.3291,
+ "pairs": 1975,
+ "pair_agreement": 0.8385,
+ "engine_prefers_scaling": 0.1716,
+ "agree_when_engine_prefers_scaling": 0.7404,
+ "agree_when_engine_prefers_flat": 0.8588,
+ "median_scaling_minus_flat_log": -0.241
+}

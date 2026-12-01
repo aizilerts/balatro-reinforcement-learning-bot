@@ -39,6 +39,15 @@
     "episodes": 100,
     "reward": "blind_progress"
   },
+  "diagnostics": {
+    "checkpoint_evaluation": {
+      "enabled": true,
+      "frequency": 50000,
+      "episodes": 20,
+      "seed_start": 30000,
+      "reward": "blind_progress"
+    }
+  },
   "training": {
     "seed": 12345,
     "total_timesteps": 100000,
@@ -46,7 +55,7 @@
     "n_steps": 2048,
     "batch_size": 128,
     "n_epochs": 4,
-    "gamma": 0.995,
+    "gamma": 0.999,
     "gae_lambda": 0.95,
     "clip_range": 0.2,
     "ent_coef": 0.02,

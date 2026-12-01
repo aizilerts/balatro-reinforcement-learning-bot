@@ -21,6 +21,8 @@ from action_history import PreviousActionObservation
 from candidate_actions import CandidateActionObservation, CANDIDATE_ACTION_FEATURES
 from candidate_policy import CandidateActionActorCriticPolicy, GameStateFeaturesExtractor
 from joker_features import JokerEffectObservation
+from reward_diagnostics import RewardComponentInfo
+from training_diagnostics import make_diagnostics_callback
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_CONFIG = HERE / "config.json"
@@ -50,7 +52,7 @@ def main() -> int:
     run_dir = args.output_dir or (DEFAULT_RUNS / run_name)
     run_dir.mkdir(parents=True, exist_ok=True)
     def make_training_env():
-        raw_env = make_env(
+        raw_env = RewardComponentInfo(make_env(
             reward_name=env_cfg["reward"],
             reward_kwargs=env_cfg.get("reward_kwargs", DEFAULT_SHAPED_REWARD),
             joker_preference=env_cfg.get("joker_preference"),
@@ -58,7 +60,7 @@ def main() -> int:
             seed_prefix=f"PPO_{seed}",
             max_free_moves=int(env_cfg["max_free_moves"]),
             on_refusal=env_cfg["on_refusal"],
-        )
+        ))
         wrapped = PreviousActionObservation(
             JokerEffectObservation(raw_env),
             max_joker_swaps_per_blind=int(env_cfg.get("max_joker_swaps_per_blind", 5)),
@@ -101,7 +103,8 @@ def main() -> int:
             save_replay_buffer=False,
             save_vecnormalize=False,
         )
-        model.learn(total_timesteps=total, callback=checkpoint, reset_num_timesteps=args.resume is None,
+        diagnostics = make_diagnostics_callback(config=config, run_dir=run_dir)
+        model.learn(total_timesteps=total, callback=[checkpoint, diagnostics], reset_num_timesteps=args.resume is None,
                     tb_log_name=run_name, progress_bar=False)
         model.save(run_dir / "maskable_ppo_final")
         metadata = {

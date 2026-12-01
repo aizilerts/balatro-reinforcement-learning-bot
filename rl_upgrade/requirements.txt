@@ -1,0 +1,5 @@
+# rl_upgrade needs the repository's own Jackdaw engine (imported as `jackdaw`,
+# normally already installed in the parent virtualenv) plus:
+numpy>=1.24
+torch>=2.0
+# The SB3 shop-policy path moved to `rl_simple/`; its requirements are there.

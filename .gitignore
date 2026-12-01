@@ -155,6 +155,8 @@ activemq-data/
 .venv
 Policy based maskable ppo/checkpoints/
 Policy based maskable ppo/runs/
+rl_simple/runs/
+rl_upgrade/runs/
 env/
 venv/
 ENV/

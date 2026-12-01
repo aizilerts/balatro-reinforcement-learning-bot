@@ -1,0 +1,8 @@
+# rl_simple trains with Stable-Baselines3's MaskablePPO, on the repository's
+# Jackdaw engine (imported as `jackdaw`, normally already installed in the
+# parent virtualenv).
+numpy>=1.24
+torch>=2.0
+gymnasium>=0.29
+stable-baselines3>=2.4
+sb3-contrib>=2.4

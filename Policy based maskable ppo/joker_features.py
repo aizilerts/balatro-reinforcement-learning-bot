@@ -155,31 +155,50 @@ class JokerPreferenceReward:
         self.skip_pack_below_capacity_penalty = float(skip_pack_below_capacity_penalty)
         self.joker_acquisition_bonus_when_room = float(joker_acquisition_bonus_when_room)
         self._last_joker_count: int | None = None
+        self.last_components: dict[str, float] = {}
 
     def reset(self) -> None:
         self._seen_jokers.clear()
         self._last_action_type = None
         self._last_joker_count = None
+        self.last_components = {}
         reset = getattr(self.base_reward, "reset", None)
         if callable(reset):
             reset()
 
     def __call__(self, transition: Any) -> float:
         reward = float(self.base_reward(transition))
+        components = _shaped_reward_components(self.base_reward, transition, reward)
+        for name in (
+            "hand_swap_penalty",
+            "repeated_sort_penalty",
+            "joker_acquisition_bonus_when_room",
+            "sell_joker_below_capacity_penalty",
+            "sell_consumable_below_capacity_penalty",
+            "skip_pack_below_capacity_penalty",
+            "use_consumable_bonus",
+            "joker_x_mult_bonus",
+            "joker_mult_bonus",
+            "joker_chips_bonus",
+        ):
+            components.setdefault(name, 0.0)
         action_type = int(getattr(transition.action, "action_type", -1))
         # Jackdaw action types 17 and 18 swap adjacent cards in the hand.
         # The order is usually irrelevant during play, but these actions can
         # loop and delay scoring; penalize each swap as requested.
         if action_type in (17, 18):
             reward -= self.hand_swap_penalty
+            components["hand_swap_penalty"] = -self.hand_swap_penalty
         # Rank Sort (19) and Suit Sort (20) are both sort actions. Penalize a
         # sort when the immediately previous action was also a sort, including
         # switching from rank sort to suit sort or vice versa.
         if action_type in (19, 20) and self._last_action_type in (19, 20):
             reward -= self.repeated_sort_penalty
+            components["repeated_sort_penalty"] = -self.repeated_sort_penalty
         self._last_action_type = action_type
         game = getattr(transition, "game", None)
         if game is None:
+            self.last_components = components
             return reward
 
         joker_count = len(game.jokers)
@@ -194,6 +213,7 @@ class JokerPreferenceReward:
             and self._last_joker_count < int(transition.prev.joker_slots)
         ):
             reward += self.joker_acquisition_bonus_when_room
+            components["joker_acquisition_bonus_when_room"] = self.joker_acquisition_bonus_when_room
         self._last_joker_count = joker_count
 
         # On sell actions, the post-action area count is one below its count
@@ -203,10 +223,12 @@ class JokerPreferenceReward:
             count_before_sale = len(game.jokers) + 1
             if count_before_sale < int(transition.prev.joker_slots):
                 reward -= self.sell_joker_below_capacity_penalty
+                components["sell_joker_below_capacity_penalty"] = -self.sell_joker_below_capacity_penalty
         elif action_type == 10:
             count_before_sale = len(game.consumables) + 1
             if count_before_sale < int(transition.prev.consumable_slots):
                 reward -= self.sell_consumable_below_capacity_penalty
+                components["sell_consumable_below_capacity_penalty"] = -self.sell_consumable_below_capacity_penalty
 
         # Packs can contain Jokers or consumables. Avoid skipping one while
         # either inventory still has room, especially before the Joker area
@@ -216,11 +238,13 @@ class JokerPreferenceReward:
             consumable_room = len(game.consumables) < int(transition.prev.consumable_slots)
             if joker_room or consumable_room:
                 reward -= self.skip_pack_below_capacity_penalty
+                components["skip_pack_below_capacity_penalty"] = -self.skip_pack_below_capacity_penalty
 
         # Using an owned consumable (11) or buying and using one in a single
         # shop action (22) gets a small bonus to reduce hoarding.
         if action_type in (11, 22):
             reward += self.use_consumable_bonus
+            components["use_consumable_bonus"] = self.use_consumable_bonus
 
         for card in game.jokers:
             key = str(card.key)
@@ -234,4 +258,67 @@ class JokerPreferenceReward:
             category = next((name for name in ("x_mult", "mult", "chips") if tags[name]), None)
             if category is not None:
                 reward += self.bonuses[category]
+                component_name = f"joker_{category}_bonus"
+                components[component_name] = components.get(component_name, 0.0) + self.bonuses[category]
+        self.last_components = components
         return reward
+
+
+def _shaped_reward_components(base_reward: Any, transition: Any, total: float) -> dict[str, float]:
+    """Break Jackdaw's ShapedReward scalar into its configured terms."""
+    if type(base_reward).__name__ != "ShapedReward":
+        return {"base_reward_unattributed": float(total)}
+
+    previous = transition.prev
+    current = transition.curr
+    shop_phase = getattr(previous.phase, "name", str(previous.phase)).upper() == "SHOP"
+    components = {
+        "step_cost": -float(base_reward.step_cost) if not shop_phase else 0.0,
+        "shop_step_cost": -float(base_reward.shop_step_cost) if shop_phase else 0.0,
+        "blind_beaten": 0.0,
+        "boss_beaten": 0.0,
+        "hands_left": 0.0,
+        "score_progress": 0.0,
+        "terminal_win": 0.0,
+        "terminal_loss": 0.0,
+    }
+    if transition.blind_beaten:
+        ante_scale = float(transition.blind_ante) / 8.0
+        components["blind_beaten"] = float(base_reward.blind_beaten) * ante_scale
+        if transition.boss_beaten:
+            components["boss_beaten"] = float(base_reward.boss_beaten) * ante_scale
+        components["hands_left"] = float(base_reward.hands_left) * int(current.hands_left)
+    target = float(previous.blind_chips)
+    chips_scored = float(transition.chips_scored)
+    if 0.0 < target < float("inf") and chips_scored:
+        components["score_progress"] = float(base_reward.score_progress) * min(chips_scored / target, 1.0)
+    if transition.run_won:
+        components["terminal_win"] = float(base_reward.win)
+    if transition.done and not current.won:
+        components["terminal_loss"] = -float(base_reward.loss)
+
+    # Preserve any future Jackdaw reward terms without silently losing them.
+    known_total = sum(components.values())
+    remainder = float(total) - known_total
+    if abs(remainder) > 1e-8:
+        components["base_reward_unattributed"] = remainder
+    return components
+
+
+class RewardComponentTracker:
+    """Keep a component record while returning an existing reward unchanged."""
+
+    def __init__(self, base_reward: Any) -> None:
+        self.base_reward = base_reward
+        self.last_components: dict[str, float] = {}
+
+    def reset(self) -> None:
+        self.last_components = {}
+        reset = getattr(self.base_reward, "reset", None)
+        if callable(reset):
+            reset()
+
+    def __call__(self, transition: Any) -> float:
+        total = float(self.base_reward(transition))
+        self.last_components = _shaped_reward_components(self.base_reward, transition, total)
+        return total

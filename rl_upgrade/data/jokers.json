@@ -1,0 +1,2537 @@
+{
+  "j_8_ball": {
+    "name": "8 Ball",
+    "effect": "1 in 4 chance for each played 8 to create a Tarot card when scored",
+    "effect_balatroseeds": "Creates a Planet card (if you have room) when the played hand holds at least two 8s.",
+    "effect_wiki": "1 in 4 chance for each played 8 to create a Tarot card when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "8 Ball"
+  },
+  "j_abstract": {
+    "name": "Abstract Joker",
+    "effect": "+3 Mult for each Joker card",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+3 Mult for each Joker card",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Abstract Joker"
+  },
+  "j_acrobat": {
+    "name": "Acrobat",
+    "effect": "3x Mult on final hand of round",
+    "effect_balatroseeds": "x3 Mult on the final hand of the round",
+    "effect_wiki": "3x Mult on final hand of round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Play 200 hands",
+    "compat_copyable": "1",
+    "wiki_title": "Acrobat"
+  },
+  "j_ancient": {
+    "name": "Ancient Joker",
+    "effect": "Each played card with [suit] gives 1.5x Mult when scored, suit changes at end of round",
+    "effect_balatroseeds": "x1.5 Mult for each card played of a specific suit. The suit changes at the end of each round",
+    "effect_wiki": "Each played card with [suit] gives 1.5x Mult when scored, suit changes at end of round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.5
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Ancient Joker"
+  },
+  "j_arrowhead": {
+    "name": "Arrowhead",
+    "effect": "Played cards with Spade suit give +50 Chips when scored",
+    "effect_balatroseeds": "Played cards with Spade suit give +50 Chips when scored",
+    "effect_wiki": "Played cards with Spade suit give +50 Chips when scored",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      50.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Chips",
+    "unlock": "Have at least 30 Spades in your deck.",
+    "compat_copyable": "1",
+    "wiki_title": "Arrowhead"
+  },
+  "j_astronomer": {
+    "name": "Astronomer",
+    "effect": "All Planet cards and Celestial Packs in the shop are free",
+    "effect_balatroseeds": "All Planet cards and Celestial Packs in the shop are free",
+    "effect_wiki": "All Planet cards and Celestial Packs in the shop are free",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "8",
+    "type": "Effect",
+    "unlock": "Discover all Planet cards.",
+    "compat_copyable": "0",
+    "wiki_title": "Astronomer"
+  },
+  "j_banner": {
+    "name": "Banner",
+    "effect": "+30 Chips for each remaining discard",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+30 Chips for each remaining discard",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      30.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Banner"
+  },
+  "j_baron": {
+    "name": "Baron",
+    "effect": "Each King held in hand gives 1.5x Mult",
+    "effect_balatroseeds": "Each King held in hand gives x1.5 Mult",
+    "effect_wiki": "Each King held in hand gives 1.5x Mult",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.5
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Baron"
+  },
+  "j_baseball": {
+    "name": "Baseball Card",
+    "effect": "Uncommon Jokers each give 1.5x Mult",
+    "effect_balatroseeds": "Uncommon Jokers each give X1.5 Mult.Note: This effect happens as each Uncommon Joker is activated, after scoring.",
+    "effect_wiki": "Uncommon Jokers each give 1.5x Mult",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.5
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Baseball Card"
+  },
+  "j_blackboard": {
+    "name": "Blackboard",
+    "effect": "3x Mult if all cards held in hand are Spades or Clubs",
+    "effect_balatroseeds": "x3 Mult if all cards held in hand are Spades or Clubs",
+    "effect_wiki": "3x Mult if all cards held in hand are Spades or Clubs",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Blackboard"
+  },
+  "j_bloodstone": {
+    "name": "Bloodstone",
+    "effect": "1 in 2 chance for played cards with Heart suit to give 1.5x Mult when scored",
+    "effect_balatroseeds": "1 in 3 chance for played cards with Heart suit to give x2 Mult when scored",
+    "effect_wiki": "1 in 2 chance for played cards with Heart suit to give 1.5x Mult when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.5,
+      2.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Multiplicative Mult",
+    "unlock": "Have at least 30 Hearts in your deck.",
+    "compat_copyable": "1",
+    "wiki_title": "Bloodstone"
+  },
+  "j_blue_joker": {
+    "name": "Blue Joker",
+    "effect": "+2 Chips for each remaining card in deck",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+2 Chips for each remaining card in deck",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Blue Joker"
+  },
+  "j_blueprint": {
+    "name": "Blueprint",
+    "effect": "Copies ability of Joker to the right",
+    "effect_balatroseeds": "Copies ability of Joker to the right",
+    "effect_wiki": "Copies ability of Joker to the right",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [],
+    "rarity": "Rare",
+    "cost": "10",
+    "type": "Effect",
+    "unlock": "Win 1 run.",
+    "compat_copyable": "1",
+    "wiki_title": "Blueprint"
+  },
+  "j_bootstraps": {
+    "name": "Bootstraps",
+    "effect": "+2 Mult for every $5 you have",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+2 Mult for every $5 you have",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0,
+      5.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Additive Mult",
+    "unlock": "Have at least 2 Polychrome Jokers at the same time.",
+    "compat_copyable": "1",
+    "wiki_title": "Bootstraps"
+  },
+  "j_brainstorm": {
+    "name": "Brainstorm",
+    "effect": "Copies the ability of leftmost Joker",
+    "effect_balatroseeds": "Copies the ability of leftmost Joker",
+    "effect_wiki": "Copies the ability of leftmost Joker",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [],
+    "rarity": "Rare",
+    "cost": "10",
+    "type": "Effect",
+    "unlock": "Discard a Royal Flush.",
+    "compat_copyable": "1",
+    "wiki_title": "Brainstorm"
+  },
+  "j_bull": {
+    "name": "Bull",
+    "effect": "+2 Chips for each $1 you have",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+2 Chips for each $1 you have",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Bull"
+  },
+  "j_burglar": {
+    "name": "Burglar",
+    "effect": "When Blind is selected, gain +3 Hands and lose all discards",
+    "effect_balatroseeds": "When Blind is selected, gain +3 Hands and lose all discards",
+    "effect_wiki": "When Blind is selected, gain +3 '''Hands''' and lose all discards",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Burglar"
+  },
+  "j_burnt": {
+    "name": "Burnt Joker",
+    "effect": "Upgrade the level of the first discarded poker hand each round",
+    "effect_balatroseeds": "Upgrade the level of the first discarded poker hand each round.Note: If the hand discarded would give a Pair when played, Pair is levelled up, and so on and so forth.",
+    "effect_wiki": "Upgrade the level of the first discarded poker hand each round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.0,
+      4.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Effect",
+    "unlock": "Sell 50 cards.",
+    "compat_copyable": "1",
+    "wiki_title": "Burnt Joker"
+  },
+  "j_business": {
+    "name": "Business Card",
+    "effect": "Played face cards have a 1 in 2 chance to give $2 when scored.",
+    "effect_balatroseeds": "Played face cards have a 1 in 2 chance to give $2 when scored.",
+    "effect_wiki": "Played face cards have a 1 in 2 chance to give $2 when scored",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Business Card"
+  },
+  "j_caino": {
+    "name": "Caino",
+    "effect": "This Joker gains 1x Mult when a face card is destroyed",
+    "effect_balatroseeds": "",
+    "effect_wiki": "This Joker gains 1x Mult when a face card is destroyed",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Legendary",
+    "cost": "20 (cannot be found in shop)",
+    "type": "Multiplicative Mult",
+    "unlock": "Find this Joker from the Soul card.",
+    "compat_copyable": "1",
+    "wiki_title": "Canio"
+  },
+  "j_campfire": {
+    "name": "Campfire",
+    "effect": "This Joker gains 0.25x Mult for each card sold, resets when Boss Blind is defeated",
+    "effect_balatroseeds": "This Joker gains x0.5 Mult for each card sold, resets when Boss Blind is defeated.Note: starts at and resets to x1 Mult.",
+    "effect_wiki": "This Joker gains 0.25x Mult for each card sold, resets when Boss Blind is defeated",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.25
+    ],
+    "rarity": "Rare",
+    "cost": "9",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Campfire"
+  },
+  "j_card_sharp": {
+    "name": "Card Sharp",
+    "effect": "3x Mult if played poker hand has already been played this round",
+    "effect_balatroseeds": "x3 Mult if played poker hand has already been played this round",
+    "effect_wiki": "3x Mult if played poker hand has already been played this round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Card Sharp"
+  },
+  "j_cartomancer": {
+    "name": "Cartomancer",
+    "effect": "Create a Tarot card when Blind is selected",
+    "effect_balatroseeds": "Create a Tarot whenever Blind is selected, if there is room",
+    "effect_wiki": "Create a Tarot card when Blind is selected",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Discover every Tarot Card.",
+    "compat_copyable": "1",
+    "wiki_title": "Cartomancer"
+  },
+  "j_castle": {
+    "name": "Castle",
+    "effect": "This Joker gains +3 Chips per discarded [suit] card, suit changes every round",
+    "effect_balatroseeds": "This Joker gains +3 Chips per discarded card from a random Suit. The suit changes every round.",
+    "effect_wiki": "This Joker gains +3 Chips per discarded [suit] card, suit changes every round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.0,
+      3.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Castle"
+  },
+  "j_cavendish": {
+    "name": "Cavendish",
+    "effect": "3x Mult 1 in 1000 chance this card is destroyed at the end of round",
+    "effect_balatroseeds": "x3 Mult, but 1 in 1000 chance this card is destroyed at the end of round.",
+    "effect_wiki": "3x Mult 1 in 1000 chance this card is destroyed at the end of round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0,
+      1000.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start. (Can only appear in the shop when Gros Michel has destroyed itself in the current run.)",
+    "compat_copyable": "1",
+    "wiki_title": "Cavendish"
+  },
+  "j_ceremonial": {
+    "name": "Ceremonial Dagger",
+    "effect": "When Blind is selected, destroy Joker to the right and permanently add double its sell value to it's Mult",
+    "effect_balatroseeds": "When Blind is selected, destroy Joker to the right and permanently add double its sell value to this Mult",
+    "effect_wiki": "When Blind is selected, destroy Joker to the right and permanently add double its sell value to it's Mult",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Ceremonial Dagger"
+  },
+  "j_certificate": {
+    "name": "Certificate",
+    "effect": "When round begins, add a random playing card with a random seal to your hand",
+    "effect_balatroseeds": "When round begins, add a random playing card with a random seal to your hand",
+    "effect_wiki": "When round begins, add a random playing card with a random seal to your hand",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Have a Gold card with a Gold Seal.",
+    "compat_copyable": "1",
+    "wiki_title": "Certificate"
+  },
+  "j_chaos": {
+    "name": "Chaos the Clown",
+    "effect": "1 free reroll per shop",
+    "effect_balatroseeds": "1 free reroll per shop",
+    "effect_wiki": "1 free Reroll per shop",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Chaos the Clown"
+  },
+  "j_chicot": {
+    "name": "Chicot",
+    "effect": "Disables effect of every Boss Blind",
+    "effect_balatroseeds": "Disables effect of every Boss BlindArtwork: This card is animated, with Chicot hovering just above the red card face.",
+    "effect_wiki": "Disables effect of every Boss Blind",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Legendary",
+    "cost": "20 (cannot be found in shop)",
+    "type": "Effect",
+    "unlock": "Find this Joker from the Soul card.",
+    "compat_copyable": "0",
+    "wiki_title": "Chicot"
+  },
+  "j_clever": {
+    "name": "Clever Joker",
+    "effect": "+80 Chips if played hand contains a Two Pair",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+80 Chips if played hand contains a Two Pair",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      80.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Clever Joker"
+  },
+  "j_cloud_9": {
+    "name": "Cloud 9",
+    "effect": "Earn $1 for each 9 in your full deck at end of round",
+    "effect_balatroseeds": "Earn $1 for each 9 in your complete deck at end of round",
+    "effect_wiki": "Earn $1 for each 9 in your full deck at end of round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Cloud 9"
+  },
+  "j_constellation": {
+    "name": "Constellation",
+    "effect": "This Joker gains 0.1x Mult every time a Planet card is used",
+    "effect_balatroseeds": "Gains x0.1 Mult per Planet card used",
+    "effect_wiki": "This Joker gains 0.1x Mult every time a Planet card is used",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.1,
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Constellation"
+  },
+  "j_crafty": {
+    "name": "Crafty Joker",
+    "effect": "+80 Chips if played hand contains a Flush",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+80 Chips if played hand contains a Flush",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      80.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Crafty Joker"
+  },
+  "j_crazy": {
+    "name": "Crazy Joker",
+    "effect": "+12 Mult if played hand contains a Straight",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+12 Mult if played hand contains a Straight",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      12.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Crazy Joker"
+  },
+  "j_credit_card": {
+    "name": "Credit Card",
+    "effect": "Go up to -$20 in debt",
+    "effect_balatroseeds": "Go up to -$20 in debt",
+    "effect_wiki": "Go up to -$20 in debt",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      20.0
+    ],
+    "rarity": "Common",
+    "cost": "1",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Credit Card"
+  },
+  "j_delayed_grat": {
+    "name": "Delayed Gratification",
+    "effect": "Earn $2 per discard if no discards are used by end of the round",
+    "effect_balatroseeds": "Earn $2 per discard if no discards are used by end of the round",
+    "effect_wiki": "Earn $2 per discard if no discards are used by end of the round",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Delayed Gratification"
+  },
+  "j_devious": {
+    "name": "Devious Joker",
+    "effect": "+100 Chips if played hand contains a Straight",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+100 Chips if played hand contains a Straight",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      100.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Devious Joker"
+  },
+  "j_diet_cola": {
+    "name": "Diet Cola",
+    "effect": "Sell this card to create a free Double Tag",
+    "effect_balatroseeds": "Sell this card to create a free Double Tag",
+    "effect_wiki": "Sell this card to create a free Double Tag",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Diet Cola"
+  },
+  "j_dna": {
+    "name": "DNA",
+    "effect": "If first hand of round has only 1 card, add a permanent copy to deck and draw it to hand",
+    "effect_balatroseeds": "If first hand of round has only 1 card, add a permanent copy to deck and draw it to hand",
+    "effect_wiki": "If first hand of round has only 1 card, add a permanent copy to deck and draw it to hand",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "DNA"
+  },
+  "j_drivers_license": {
+    "name": "Driver's License",
+    "effect": "3x Mult if you have at least 16 Enhanced cards in your full deck",
+    "effect_balatroseeds": "x3 Mult if you have at least 16 enhanced cards",
+    "effect_wiki": "3x Mult if you have at least 16 Enhanced cards in your full deck",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Rare",
+    "cost": "7",
+    "type": "Multiplicative Mult",
+    "unlock": "Enhance 16 cards in your deck",
+    "compat_copyable": "1",
+    "wiki_title": "Driver's License"
+  },
+  "j_droll": {
+    "name": "Droll Joker",
+    "effect": "+10 Mult if played hand contains a Flush",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+10 Mult if played hand contains a Flush",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      10.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Droll Joker"
+  },
+  "j_drunkard": {
+    "name": "Drunkard",
+    "effect": "+1 discard each round",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+1 discard each round",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Drunkard"
+  },
+  "j_duo": {
+    "name": "The Duo",
+    "effect": "2x Mult if played hand contains a Pair",
+    "effect_balatroseeds": "x2 Mult when the hand contains a Pair",
+    "effect_wiki": "2x Mult if played hand contains a Pair",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Win a run without playing a Pair.",
+    "compat_copyable": "1",
+    "wiki_title": "The Duo"
+  },
+  "j_dusk": {
+    "name": "Dusk",
+    "effect": "Retrigger all played cards in final hand of the round",
+    "effect_balatroseeds": "Retrigger all played cards in final hand of round",
+    "effect_wiki": "Retrigger all played cards in final hand of the round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Retrigger",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Dusk"
+  },
+  "j_egg": {
+    "name": "Egg",
+    "effect": "Gains $3 of sell value at end of round",
+    "effect_balatroseeds": "Gains $3 of sell value at end of round",
+    "effect_wiki": "Gains $3 of sell value at end of round",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Egg"
+  },
+  "j_erosion": {
+    "name": "Erosion",
+    "effect": "+4 Mult for each card below [the deck's starting size] in your full deck",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+4 Mult for each card below [the deck's starting size] in your full deck",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Erosion"
+  },
+  "j_even_steven": {
+    "name": "Even Steven",
+    "effect": "Played cards with even rank give +4 Mult when scored (10, 8, 6, 4, 2)",
+    "effect_balatroseeds": "Played cards with even rank give +4 Mult when scoredNote: Even ranks are 2, 4, 6, 8 and 10.",
+    "effect_wiki": "Played cards with even rank give +4 Mult when scored (10, 8, 6, 4, 2)",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Even Steven"
+  },
+  "j_faceless": {
+    "name": "Faceless Joker",
+    "effect": "Earn $5 if 3 or more face cards are discarded at the same time",
+    "effect_balatroseeds": "Earn $5 if 3 or more face cards are discarded at the same time",
+    "effect_wiki": "Earn $5 if 3 or more face cards are discarded at the same time",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      3.0,
+      5.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Faceless Joker"
+  },
+  "j_family": {
+    "name": "The Family",
+    "effect": "4x Mult if played hand contains a Four of a Kind",
+    "effect_balatroseeds": "x4 Mult when the hand contains Four of a Kind",
+    "effect_wiki": "4x Mult if played hand contains a Four of a Kind",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Win a run without playing a Four of a Kind.",
+    "compat_copyable": "1",
+    "wiki_title": "The Family"
+  },
+  "j_fibonacci": {
+    "name": "Fibonacci",
+    "effect": "Each played Ace, 2, 3, 5, or 8 gives +8 Mult when scored",
+    "effect_balatroseeds": "Each played Ace, 2, 3, 5, and 8 gives +8 Mult when scored.",
+    "effect_wiki": "Each played Ace, 2, 3, 5, or 8 gives +8 Mult when scored",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      8.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "8",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Fibonacci"
+  },
+  "j_flash": {
+    "name": "Flash Card",
+    "effect": "This Joker gains +2 Mult per reroll in the shop",
+    "effect_balatroseeds": "",
+    "effect_wiki": "This Joker gains +2 Mult per reroll in the shop",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.0,
+      2.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Flash Card"
+  },
+  "j_flower_pot": {
+    "name": "Flower Pot",
+    "effect": "3x Mult if poker hand contains a Diamond card, Club card, Heart card, and Spade card",
+    "effect_balatroseeds": "x3 Mult if played hand has a scoring Diamond card, Club card, Heart card, and Spade card.Note: Wild cards do not count as all four suits for this, but a wild card will count as any single suit in order to complete the joker's requirements.",
+    "effect_wiki": "3x Mult if poker hand contains a Diamond card, Club card, Heart card, and Spade card",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Reach Ante Level 8",
+    "compat_copyable": "1",
+    "wiki_title": "Flower Pot"
+  },
+  "j_fortune_teller": {
+    "name": "Fortune Teller",
+    "effect": "+1 Mult per Tarot card used this run",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+1 Mult per Tarot card used this run",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Common",
+    "cost": "6",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Fortune Teller"
+  },
+  "j_four_fingers": {
+    "name": "Four Fingers",
+    "effect": "All Flushes and Straights can be made with 4 cards",
+    "effect_balatroseeds": "All Flushes and Straights can be made with 4 cards.Note: The fifth card is scored if it is part of the flush or straight, or ignored otherwise.",
+    "effect_wiki": "All Flushes and Straights can be made with 4 cards",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Four Fingers"
+  },
+  "j_gift": {
+    "name": "Gift Card",
+    "effect": "Add $1 of sell value to every Joker and Consumable card at end of round",
+    "effect_balatroseeds": "Adds $1 to the sell value of every Joker and Consumable card at the end of round",
+    "effect_wiki": "Add $1 of sell value to every Joker and Consumable card at end of round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Gift Card"
+  },
+  "j_glass": {
+    "name": "Glass Joker",
+    "effect": "This Joker gains 0.75x Mult for every Glass Card that is destroyed",
+    "effect_balatroseeds": "Gain x0.5 Mult for each Glass Card that is destroyedNote: Starts at x1 Mult",
+    "effect_wiki": "This Joker gains 0.75x Mult for every Glass Card that is destroyed",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.75,
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Have 5 or more Glass cards in your deck. (Can only appear in the shop when there is a Glass Card in the deck.)",
+    "compat_copyable": "1",
+    "wiki_title": "Glass Joker"
+  },
+  "j_gluttenous_joker": {
+    "name": "Gluttonous Joker",
+    "effect": "Played cards with Club suit give +3 Mult when scored",
+    "effect_balatroseeds": "Played cards with Club suit give +4 Mult when scored",
+    "effect_wiki": "Played cards with Club suit give +3 Mult when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Gluttonous Joker"
+  },
+  "j_golden": {
+    "name": "Golden Joker",
+    "effect": "Earn $4 at end of round",
+    "effect_balatroseeds": "Earn $4 at the end of each round",
+    "effect_wiki": "Earn $4 at end of round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Common",
+    "cost": "6",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Golden Joker"
+  },
+  "j_greedy_joker": {
+    "name": "Greedy Joker",
+    "effect": "Played cards with Diamond suit give +3 Mult when scored",
+    "effect_balatroseeds": "Played cards with Diamond suit give +4 Mult when scored",
+    "effect_wiki": "Played cards with Diamond suit give +3 Mult when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Greedy Joker"
+  },
+  "j_green_joker": {
+    "name": "Green Joker",
+    "effect": "+1 Mult per hand played -1 Mult per discard",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+1 Mult per hand played -1 Mult per discard",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Green Joker"
+  },
+  "j_gros_michel": {
+    "name": "Gros Michel",
+    "effect": "+15 Mult 1 in 6 chance this card is destroyed at the end of round.",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+15 Mult 1 in 6 chance this card is destroyed at the end of round.",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      6.0,
+      15.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Gros Michel"
+  },
+  "j_hack": {
+    "name": "Hack",
+    "effect": "Retrigger each played 2, 3, 4, or 5",
+    "effect_balatroseeds": "Retriggers each played 2, 3, 4, and 5",
+    "effect_wiki": "Retrigger each played 2, 3, 4, or 5",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Retrigger",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Hack"
+  },
+  "j_half": {
+    "name": "Half Joker",
+    "effect": "+20 Mult if played hand contains 3 or fewer cards",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+20 Mult if played hand contains 3 or fewer cards",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0,
+      20.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Half Joker"
+  },
+  "j_hallucination": {
+    "name": "Hallucination",
+    "effect": "1 in 2 chance to create a Tarot card when any Booster Pack is opened",
+    "effect_balatroseeds": "When any Booster Pack is opened, there is a 1 in 2 chance of creating a random Tarot card, if you have room",
+    "effect_wiki": "1 in 2 chance to create a Tarot card when any Booster Pack is opened",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Hallucination"
+  },
+  "j_hanging_chad": {
+    "name": "Hanging Chad",
+    "effect": "Retrigger first played card used in scoring 2 additional times",
+    "effect_balatroseeds": "Retrigger the first played card used in scoring",
+    "effect_wiki": "Retrigger first played card used in scoring 2 additional times",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Retrigger",
+    "unlock": "Beat a Boss Blind with a High Card hand.",
+    "compat_copyable": "1",
+    "wiki_title": "Hanging Chad"
+  },
+  "j_hiker": {
+    "name": "Hiker",
+    "effect": "Every played card permanently gains +5 Chips when scored",
+    "effect_balatroseeds": "Every played card permanently gains +4 Chips when scored (until end of run)",
+    "effect_wiki": "Every played card permanently gains +5 Chips when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      5.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Hiker"
+  },
+  "j_hit_the_road": {
+    "name": "Hit the Road",
+    "effect": "This Joker gains 0.5x Mult for every Jack discarded this round",
+    "effect_balatroseeds": "Gains x0.5 Mult for every Jack discarded this round",
+    "effect_wiki": "This Joker gains 0.5x Mult for every Jack discarded this round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.5
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Discard 5 Jacks at the same time.",
+    "compat_copyable": "1",
+    "wiki_title": "Hit the Road"
+  },
+  "j_hologram": {
+    "name": "Hologram",
+    "effect": "This Joker gains 0.25x Mult every time a playing card is added to your deck",
+    "effect_balatroseeds": "Gains x0.25 Mult per playing card added to your deck.Note: starts at x1 Mult.",
+    "effect_wiki": "This Joker gains 0.25x Mult every time a playing card is added to your deck",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.25,
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Hologram"
+  },
+  "j_ice_cream": {
+    "name": "Ice Cream",
+    "effect": "+100 Chips -5 Chips for every hand played",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+100 Chips -5 Chips for every hand played",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      5.0,
+      100.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Ice Cream"
+  },
+  "j_idol": {
+    "name": "The Idol",
+    "effect": "Each played [rank] of [suit] gives 2x Mult when scored Card changes every round",
+    "effect_balatroseeds": "x2 Mult when a random, specific card is scored. Card changes every round.Note: for example, the card may be an Ace of Spades, or 7 of Diamonds.",
+    "effect_wiki": "Each played [rank] of [suit] gives 2x Mult when scored Card changes every round",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "In one hand, earn at least 1,000,000 Chips.",
+    "compat_copyable": "1",
+    "wiki_title": "The Idol"
+  },
+  "j_invisible": {
+    "name": "Invisible Joker",
+    "effect": "After 2 rounds, sell this card to Duplicate a random Joker (Removes Negative from copy)",
+    "effect_balatroseeds": "After three rounds, sell this Joker to duplicate a random JokerNote: Removes Negative from the copy",
+    "effect_wiki": "After 2 rounds, sell this card to Duplicate a random Joker (Removes Negative from copy)",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Effect",
+    "unlock": "Win a game while never having more than 4 jokers.",
+    "compat_copyable": "0",
+    "wiki_title": "Invisible Joker"
+  },
+  "j_joker": {
+    "name": "Joker",
+    "effect": "+4 Mult",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+4 Mult",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Common",
+    "cost": "2",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Joker"
+  },
+  "j_jolly": {
+    "name": "Jolly Joker",
+    "effect": "+8 Mult if played hand contains a Pair",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+8 Mult if played hand contains a Pair",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      8.0
+    ],
+    "rarity": "Common",
+    "cost": "3",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Jolly Joker"
+  },
+  "j_juggler": {
+    "name": "Juggler",
+    "effect": "+1 hand size",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+1 hand size",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Juggler"
+  },
+  "j_loyalty_card": {
+    "name": "Loyalty Card",
+    "effect": "4x Mult every 6 hands played 5 remaining",
+    "effect_balatroseeds": "x4 Mult every 6 hands played. (Bonus only applies on every 6th hand played.)",
+    "effect_wiki": "4x Mult every 6 hands played 5 remaining",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0,
+      5.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Loyalty Card"
+  },
+  "j_luchador": {
+    "name": "Luchador",
+    "effect": "Sell this card to disable the current Boss Blind",
+    "effect_balatroseeds": "Sell this card to disable the current Boss BlindNote: must be sold during the fight.",
+    "effect_wiki": "Sell this card to disable the current Boss Blind",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Luchador"
+  },
+  "j_lucky_cat": {
+    "name": "Lucky Cat",
+    "effect": "This Joker gains 0.25x Mult every time a Lucky card successfully triggers",
+    "effect_balatroseeds": "",
+    "effect_wiki": "This Joker gains 0.25x Mult every time a Lucky card successfully triggers",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.25,
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start. (Can only appear in the shop when there is a Lucky Card in the deck.)",
+    "compat_copyable": "1",
+    "wiki_title": "Lucky Cat"
+  },
+  "j_lusty_joker": {
+    "name": "Lusty Joker",
+    "effect": "Played cards with Heart suit give +3 Mult when scored",
+    "effect_balatroseeds": "Played cards with Heart suit give +4 Mult when scored",
+    "effect_wiki": "Played cards with Heart suit give +3 Mult when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Lusty Joker"
+  },
+  "j_mad": {
+    "name": "Mad Joker",
+    "effect": "+10 Mult if played hand contains a Two Pair",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+10 Mult if played hand contains a Two Pair",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      10.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Mad Joker"
+  },
+  "j_madness": {
+    "name": "Madness",
+    "effect": "When Small Blind or Big Blind is selected, gain 0.5x Mult and destroy a random Joker",
+    "effect_balatroseeds": "When Blind is selected, gain X0.5 Mult and destroy a random Joker",
+    "effect_wiki": "When Small Blind or Big Blind is selected, gain 0.5x Mult and destroy a random Joker",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.5
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Madness"
+  },
+  "j_mail": {
+    "name": "Mail-In Rebate",
+    "effect": "Earn $5 for each discarded [rank], rank changes every round",
+    "effect_balatroseeds": "Earn $3 for each discarded card of a random rank. Rank changes every round.",
+    "effect_wiki": "Earn $5 for each discarded [rank], rank changes every round",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      5.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Mail-In Rebate"
+  },
+  "j_marble": {
+    "name": "Marble Joker",
+    "effect": "Adds one Stone card to the deck when Blind is selected",
+    "effect_balatroseeds": "Adds one Stone card to the deck when Blind is selected",
+    "effect_wiki": "Adds one Stone card to the deck when Blind is selected",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Marble Joker"
+  },
+  "j_matador": {
+    "name": "Matador",
+    "effect": "Earn $8 if played hand triggers the Boss Blind ability",
+    "effect_balatroseeds": "Earn $8 if the played hand triggers the Boss Blind's ability",
+    "effect_wiki": "Earn $8 if played hand triggers the Boss Blind ability",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      8.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Economy",
+    "unlock": "Defeat a Boss Blind in one hand, without using discards.",
+    "compat_copyable": "1",
+    "wiki_title": "Matador"
+  },
+  "j_merry_andy": {
+    "name": "Merry Andy",
+    "effect": "+3 discards each round, -1 hand size",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+3 discards each round, -1 hand size",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      -1.0,
+      3.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Effect",
+    "unlock": "Win a run in 12 or fewer rounds",
+    "compat_copyable": "0",
+    "wiki_title": "Merry Andy"
+  },
+  "j_midas_mask": {
+    "name": "Midas Mask",
+    "effect": "All played face cards become Gold cards when scored",
+    "effect_balatroseeds": "All face cards become Gold cards when played",
+    "effect_wiki": "All played face cards become Gold cards when scored",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Midas Mask"
+  },
+  "j_mime": {
+    "name": "Mime",
+    "effect": "Retrigger all card 'held in hand' abilities",
+    "effect_balatroseeds": "Retrigger all card 'held in hand' abilities",
+    "effect_wiki": "Retrigger all card held in hand abilities",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Retrigger",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Mime"
+  },
+  "j_misprint": {
+    "name": "Misprint",
+    "effect": "+0-23 Mult",
+    "effect_balatroseeds": "Adds a random Mult between 0 and 23 inclusive.Note: The descriptor is constantly changing and glitching to represent this.",
+    "effect_wiki": "+0-23 Mult",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.0,
+      23.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Misprint"
+  },
+  "j_mr_bones": {
+    "name": "Mr. Bones",
+    "effect": "Prevents Death if chips scored are at least 25% of required chips self destructs",
+    "effect_balatroseeds": "Prevents Death if Chips scored are at least 25% of the value required to beat the blind. Self Destructs after it saves you.",
+    "effect_wiki": "Prevents Death if chips scored are at least 25% of required chips self destructs",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Effect",
+    "unlock": "Lose five runs.",
+    "compat_copyable": "0",
+    "wiki_title": "Mr. Bones"
+  },
+  "j_mystic_summit": {
+    "name": "Mystic Summit",
+    "effect": "+15 Mult when 0 discards remaining",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+15 Mult when 0 discards remaining",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.0,
+      15.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Mystic Summit"
+  },
+  "j_obelisk": {
+    "name": "Obelisk",
+    "effect": "This Joker gains 0.2x Mult per consecutive hand played without playing your most played poker hand",
+    "effect_balatroseeds": "x0.2 Mult per consecutive hand played without playing your most played poker hand.Note: starts at x1 Mult. If you play any of your most-played hands, including ties, it resets to x1 Mult.",
+    "effect_wiki": "This Joker gains 0.2x Mult per consecutive hand played without playing your most played poker hand",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.2,
+      1.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Obelisk"
+  },
+  "j_odd_todd": {
+    "name": "Odd Todd",
+    "effect": "Played cards with odd rank give +31 Chips when scored (A, 9, 7, 5, 3)",
+    "effect_balatroseeds": "Played cards with odd rank give +30 Chips when scoredNote: Odd ranks are Ace, 3, 5, 7 and 9.",
+    "effect_wiki": "Played cards with odd rank give +31 Chips when scored (A, 9, 7, 5, 3)",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      31.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Odd Todd"
+  },
+  "j_onyx_agate": {
+    "name": "Onyx Agate",
+    "effect": "Played cards with Club suit give +7 Mult when scored",
+    "effect_balatroseeds": "Played cards with Club suit give +8 Mult when scored",
+    "effect_wiki": "Played cards with Club suit give +7 Mult when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      7.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Additive Mult",
+    "unlock": "Have at least 30 Clubs in your deck",
+    "compat_copyable": "1",
+    "wiki_title": "Onyx Agate"
+  },
+  "j_oops": {
+    "name": "Oops! All 6s",
+    "effect": "Doubles all listed probabilities (ex: 1 in 3 -> 2 in 3)",
+    "effect_balatroseeds": "Doubles all probabilities.Note: For example, a 1 in 3 chance becomes a 2 in 3 chance, and a 1 in 1000 chance becomes a 2 in 1000 chance.",
+    "effect_wiki": "Doubles all listed probabilities (ex: 1 in 3 -> 2 in 3)",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "4",
+    "type": "Effect",
+    "unlock": "Earn at least 10,000 Chips in a single hand.",
+    "compat_copyable": "0",
+    "wiki_title": "Oops! All 6s"
+  },
+  "j_order": {
+    "name": "The Order",
+    "effect": "3x Mult if played hand contains a Straight",
+    "effect_balatroseeds": "x3 Mult if played hand contains a Straight",
+    "effect_wiki": "3x Mult if played hand contains a Straight",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Win a run without playing a Straight.",
+    "compat_copyable": "1",
+    "wiki_title": "The Order"
+  },
+  "j_pareidolia": {
+    "name": "Pareidolia",
+    "effect": "All cards are considered face cards",
+    "effect_balatroseeds": "All cards are considered face cards.Note: They keep their normal ranks and scoring values.",
+    "effect_wiki": "All cards are considered face cards",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Pareidolia"
+  },
+  "j_perkeo": {
+    "name": "Perkeo",
+    "effect": "Creates a Negative copy of 1 random consumable card in your possession at the end of the shop",
+    "effect_balatroseeds": "Create a Negative copy of 1 random Consumable card in your possession at the end of the shopArtwork: This card is animated, with Perkeo hovering just above the green card face.",
+    "effect_wiki": "Creates a Negative copy of 1 random consumable card in your possession at the end of the shop",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Legendary",
+    "cost": "20 (cannot be found in shop)",
+    "type": "Effect",
+    "unlock": "Find this Joker from the Soul card.",
+    "compat_copyable": "1",
+    "wiki_title": "Perkeo"
+  },
+  "j_photograph": {
+    "name": "Photograph",
+    "effect": "First played face card gives 2x Mult when scored",
+    "effect_balatroseeds": "First played face card gives x2 Mult when scored",
+    "effect_wiki": "First played face card gives 2x Mult when scored",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Photograph"
+  },
+  "j_popcorn": {
+    "name": "Popcorn",
+    "effect": "+20 Mult -4 Mult per round played",
+    "effect_balatroseeds": "Starts at +20 Mult, but -4 Mult for each round played.Note: When it reaches +0 Mult, the popcorn is empty and destroys itself.",
+    "effect_wiki": "+20 Mult -4 Mult per round played",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0,
+      20.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Popcorn"
+  },
+  "j_raised_fist": {
+    "name": "Raised Fist",
+    "effect": "Adds double the rank of lowest ranked card held in hand to Mult",
+    "effect_balatroseeds": "Adds double the rank of lowest card held in hand to Mult.",
+    "effect_wiki": "Adds double the rank of lowest ranked card held in hand to Mult",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Raised Fist"
+  },
+  "j_ramen": {
+    "name": "Ramen",
+    "effect": "2x Mult, loses 0.01x Mult per card discarded",
+    "effect_balatroseeds": "Gives x2 Mult. Loses x0.01 Mult for per card discarded (for any reason)",
+    "effect_wiki": "2x Mult, loses 0.01x Mult per card discarded",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.01,
+      2.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Ramen"
+  },
+  "j_red_card": {
+    "name": "Red Card",
+    "effect": "This Joker gains +3 Mult when any Booster Pack is skipped",
+    "effect_balatroseeds": "Starting at +0 Mult, gains +3 Mult when any Booster pack is skipped.",
+    "effect_wiki": "This Joker gains +3 Mult when any Booster Pack is skipped",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Red Card"
+  },
+  "j_reserved_parking": {
+    "name": "Reserved Parking",
+    "effect": "Each face card held in hand has a 1 in 2 chance to give $1",
+    "effect_balatroseeds": "Each face card held in hand has a 1 in 2 chance to give $1",
+    "effect_wiki": "Each face card held in hand has a 1 in 2 chance to give $1",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      1.0,
+      2.0
+    ],
+    "rarity": "Common",
+    "cost": "6",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Reserved Parking"
+  },
+  "j_ride_the_bus": {
+    "name": "Ride the Bus",
+    "effect": "This Joker gains +1 Mult per consecutive hand played without a scoring face card",
+    "effect_balatroseeds": "",
+    "effect_wiki": "This Joker gains +1 Mult per consecutive hand played without a scoring face card",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Common",
+    "cost": "6",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Ride the Bus"
+  },
+  "j_riff_raff": {
+    "name": "Riff-raff",
+    "effect": "When Blind is selected, create 2 Common Jokers",
+    "effect_balatroseeds": "When Blind is selected, create up to 2 Common Jokers, if you have room",
+    "effect_wiki": "When Blind is selected, create 2 Common Jokers",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Common",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Riff-Raff"
+  },
+  "j_ring_master": {
+    "name": "Showman",
+    "effect": "Joker, Tarot, Planet, and Spectral cards may appear multiple times",
+    "effect_balatroseeds": "Joker, Tarot, Planet, and Spectral cards may appear multiple times",
+    "effect_wiki": "Joker, Tarot, Planet, and Spectral cards may appear multiple times",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Effect",
+    "unlock": "Reach Ante level 4",
+    "compat_copyable": "0",
+    "wiki_title": "Showman"
+  },
+  "j_rocket": {
+    "name": "Rocket",
+    "effect": "Earn $1 at end of round. Payout increases by $2 when Boss Blind is defeated",
+    "effect_balatroseeds": "Earn $1 at the end of round. Gains $2 when Boss Blind is defeated",
+    "effect_wiki": "Earn $1 at end of round. Payout increases by $2 when Boss Blind is defeated",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0,
+      2.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Rocket"
+  },
+  "j_rough_gem": {
+    "name": "Rough Gem",
+    "effect": "Played cards with Diamond suit earn $1 when scored",
+    "effect_balatroseeds": "Played cards with Diamond suit earn $1 when scored",
+    "effect_wiki": "Played cards with Diamond suit earn $1 when scored",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Economy",
+    "unlock": "Have at least 30 Diamonds in your deck",
+    "compat_copyable": "1",
+    "wiki_title": "Rough Gem"
+  },
+  "j_runner": {
+    "name": "Runner",
+    "effect": "Gains +15 Chips if played hand contains a Straight",
+    "effect_balatroseeds": "Gains +10 Chips if played hand contains a Straight.",
+    "effect_wiki": "Gains +15 Chips if played hand contains a Straight",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.0,
+      15.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Runner"
+  },
+  "j_satellite": {
+    "name": "Satellite",
+    "effect": "Earn $1 at end of round per unique Planet card used this run",
+    "effect_balatroseeds": "Gain $1 at the end of round for every unique Planet Card used this run",
+    "effect_wiki": "Earn $1 at end of round per unique Planet card used this run",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Economy",
+    "unlock": "Have at least $400.",
+    "compat_copyable": "0",
+    "wiki_title": "Satellite"
+  },
+  "j_scary_face": {
+    "name": "Scary Face",
+    "effect": "Played face cards give +30 chips when scored",
+    "effect_balatroseeds": "Played face cards give +30 chips when scored",
+    "effect_wiki": "Played face cards give +30 Chips when scored",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      30.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Scary Face"
+  },
+  "j_scholar": {
+    "name": "Scholar",
+    "effect": "Played Aces give +20 Chips and +4 Mult when scored",
+    "effect_balatroseeds": "Played Aces give +20 Chips and +4 Mult when scored",
+    "effect_wiki": "Played Aces give +20 Chips and +4 Mult when scored",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      4.0,
+      20.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Chips and Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Scholar"
+  },
+  "j_seance": {
+    "name": "Seance",
+    "effect": "If poker hand is a Straight Flush, create a random Spectral card",
+    "effect_balatroseeds": "If poker hand is a Straight Flush, create a random Spectral card, if you have room",
+    "effect_wiki": "If poker hand is a Straight Flush, create a random Spectral card",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Séance"
+  },
+  "j_seeing_double": {
+    "name": "Seeing Double",
+    "effect": "2x Mult if played hand has a scoring Club card and a scoring card of any other suit",
+    "effect_balatroseeds": "x2 Mult if played hand has a scoring Club card and a scoring card of any other suit",
+    "effect_wiki": "2x Mult if played hand has a scoring Club card and a scoring card of any other suit",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Play a hand that contains four 7 of Clubs. Other suits that count as clubs (e.g. wild suits) with rank 7 will also count.",
+    "compat_copyable": "1",
+    "wiki_title": "Seeing Double"
+  },
+  "j_selzer": {
+    "name": "Seltzer",
+    "effect": "Retrigger all cards played for the next 10 hands",
+    "effect_balatroseeds": "Retrigger all cards played for the next 10 handsNote: when the seltzer is empty, this Joker removes itself.",
+    "effect_wiki": "Retrigger all cards played for the next 10 hands",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      10.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Retrigger",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Seltzer"
+  },
+  "j_shoot_the_moon": {
+    "name": "Shoot the Moon",
+    "effect": "Each Queen held in hand gives +13 Mult",
+    "effect_balatroseeds": "",
+    "effect_wiki": "Each Queen held in hand gives +13 Mult",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      13.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Play every Heart card in your deck in one round.",
+    "compat_copyable": "1",
+    "wiki_title": "Shoot the Moon"
+  },
+  "j_shortcut": {
+    "name": "Shortcut",
+    "effect": "Allows Straights to be made with gaps of 1 rank (ex: 10 8 6 5 3)",
+    "effect_balatroseeds": "Straights can be made with gaps of 1 rank. There can be multiple gaps in a Straight.Note: For example, 2 3 5 7 8 now works as a Straight, with its two 1-rank gaps.",
+    "effect_wiki": "Allows Straights to be made with gaps of 1 rank (ex: 10 8 6 5 3)",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Shortcut"
+  },
+  "j_sixth_sense": {
+    "name": "Sixth Sense",
+    "effect": "If first hand of round is a single 6, destroy it and create a Spectral card",
+    "effect_balatroseeds": "If first played hand of the round is a single 6, destroy it and create a Spectral card, if you have room",
+    "effect_wiki": "If first hand of round is a single 6, destroy it and create a Spectral card",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Sixth Sense"
+  },
+  "j_sly": {
+    "name": "Sly Joker",
+    "effect": "+50 Chips if played hand contains a Pair",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+50 Chips if played hand contains a Pair",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      50.0
+    ],
+    "rarity": "Common",
+    "cost": "3",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Sly Joker"
+  },
+  "j_smeared": {
+    "name": "Smeared Joker",
+    "effect": "Hearts and Diamonds count as the same suit, Spades and Clubs count as the same suit",
+    "effect_balatroseeds": "Hearts and Diamonds count as the same suit, Spades and Clubs count as the same suit",
+    "effect_wiki": "Hearts and Diamonds count as the same suit, Spades and Clubs count as the same suit",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Effect",
+    "unlock": "Have 3 or more Wild Cards in your deck.",
+    "compat_copyable": "0",
+    "wiki_title": "Smeared Joker"
+  },
+  "j_smiley": {
+    "name": "Smiley Face",
+    "effect": "Played face cards give +5 Mult when scored",
+    "effect_balatroseeds": "Played face cards give +4 Mult when scored",
+    "effect_wiki": "Played face cards give +5 Mult when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      5.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Smiley Face"
+  },
+  "j_sock_and_buskin": {
+    "name": "Sock and Buskin",
+    "effect": "Retrigger all played face cards",
+    "effect_balatroseeds": "Retriggers all face cards an additional time.",
+    "effect_wiki": "Retrigger all played face cards",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Retrigger",
+    "unlock": "Play 300 face cards across all runs.",
+    "compat_copyable": "1",
+    "wiki_title": "Sock and Buskin"
+  },
+  "j_space": {
+    "name": "Space Joker",
+    "effect": "1 in 4 chance to upgrade level of played poker hand",
+    "effect_balatroseeds": "1 in 4 chance to upgrade the level of played poker hand, before it's scored.",
+    "effect_wiki": "1 in 4 chance to upgrade level of played poker hand",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Space Joker"
+  },
+  "j_splash": {
+    "name": "Splash",
+    "effect": "Every played card counts in scoring",
+    "effect_balatroseeds": "Every played card counts in scoring",
+    "effect_wiki": "Every played card counts in scoring",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [],
+    "rarity": "Common",
+    "cost": "3",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Splash"
+  },
+  "j_square": {
+    "name": "Square Joker",
+    "effect": "This Joker gains +4 Chips if played hand has exactly 4 cards",
+    "effect_balatroseeds": "Gains +4 Chips if played hand contains exactly four cards",
+    "effect_wiki": "This Joker gains +4 Chips if played hand has exactly 4 cards",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.0,
+      4.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Square Joker"
+  },
+  "j_steel_joker": {
+    "name": "Steel Joker",
+    "effect": "Gives 0.2x Mult for each Steel Card in your full deck",
+    "effect_balatroseeds": "This Joker gains x0.25 Mult for each Steel Card in your full deck",
+    "effect_wiki": "Gives 0.2x Mult for each Steel Card in your full deck",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.2
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start. (Can only appear in the shop when there is a Steel Card in the deck.)",
+    "compat_copyable": "1",
+    "wiki_title": "Steel Joker"
+  },
+  "j_stencil": {
+    "name": "Joker Stencil",
+    "effect": "1x Mult for each empty Joker slot. '''Joker Stencil''' included",
+    "effect_balatroseeds": "x1 Mult for each empty Joker slot.Note: Joker Stencil also counts as an empty slot.",
+    "effect_wiki": "1x Mult for each empty Joker slot. '''Joker Stencil''' included",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Uncommon",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Joker Stencil"
+  },
+  "j_stone": {
+    "name": "Stone Joker",
+    "effect": "Gives +25 Chips for each Stone Card in your full deck",
+    "effect_balatroseeds": "This Joker gains +25 Chips for each Stone Card in your full deck",
+    "effect_wiki": "Gives +25 Chips for each Stone Card in your full deck",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      25.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Chips",
+    "unlock": "Available from start. (Can only appear in the shop when there is a Stone Card in the deck.)",
+    "compat_copyable": "1",
+    "wiki_title": "Stone Joker"
+  },
+  "j_stuntman": {
+    "name": "Stuntman",
+    "effect": "+250 Chips, -2 hand size",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+250 Chips, -2 hand size",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0,
+      250.0
+    ],
+    "rarity": "Rare",
+    "cost": "7",
+    "type": "Chips",
+    "unlock": "Earn at least 100 million (100,000,000) Chips in a single hand.",
+    "compat_copyable": "1",
+    "wiki_title": "Stuntman"
+  },
+  "j_supernova": {
+    "name": "Supernova",
+    "effect": "Adds the number of times poker hand has been played this run to Mult",
+    "effect_balatroseeds": "Adds the number of times poker hand has been played to Mult",
+    "effect_wiki": "Adds the number of times poker hand has been played this run to Mult",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Supernova"
+  },
+  "j_superposition": {
+    "name": "Superposition",
+    "effect": "Create a Tarot card if poker hand contains an Ace and a Straight",
+    "effect_balatroseeds": "Create a Tarot card if poker hand contains an Ace and a Straight, if you have room",
+    "effect_wiki": "Create a Tarot card if poker hand contains an Ace and a Straight",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Superposition"
+  },
+  "j_swashbuckler": {
+    "name": "Swashbuckler",
+    "effect": "Adds the sell value of all other owned Jokers to Mult",
+    "effect_balatroseeds": "Adds the sell value of all owned Jokers left of this card to Mult",
+    "effect_wiki": "Adds the sell value of all other owned Jokers to Mult",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Sell 20 Jokers.",
+    "compat_copyable": "1",
+    "wiki_title": "Swashbuckler"
+  },
+  "j_throwback": {
+    "name": "Throwback",
+    "effect": "0.25x Mult for each Blind skipped this run",
+    "effect_balatroseeds": "x0.25 Mult for each Blind skipped this runNote: Starts at x1 Mult",
+    "effect_wiki": "0.25x Mult for each Blind skipped this run",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.25
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Multiplicative Mult",
+    "unlock": "Continue a run from the Main Menu.",
+    "compat_copyable": "1",
+    "wiki_title": "Throwback"
+  },
+  "j_ticket": {
+    "name": "Golden Ticket",
+    "effect": "Played Gold cards earn $4 when scored",
+    "effect_balatroseeds": "Played Gold cards earn $3 when scored",
+    "effect_wiki": "Played Gold cards earn $4 when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Economy",
+    "unlock": "Play a 5 card hand that contains only Gold cards. (Can only appear in the shop when there is a Gold Card in the deck.)",
+    "compat_copyable": "1",
+    "wiki_title": "Golden Ticket"
+  },
+  "j_to_the_moon": {
+    "name": "To the Moon",
+    "effect": "Earn an extra $1 of interest for every $5 you have at end of round",
+    "effect_balatroseeds": "Earn an extra $1 of interest for every $5 you have at the end of round",
+    "effect_wiki": "Earn an extra $1 of interest for every $5 you have at end of round",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "5",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "To the Moon"
+  },
+  "j_todo_list": {
+    "name": "To Do List",
+    "effect": "Earn $4 if poker hand is a [Poker&nbsp;Hand], poker hand changes at end of round",
+    "effect_balatroseeds": "Earn $5 if poker hand is a specific poker hand. The poker hand changes on every payout.",
+    "effect_wiki": "Earn $4 if poker hand is a [Poker&nbsp;Hand], poker hand changes at end of round",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "To Do List"
+  },
+  "j_trading": {
+    "name": "Trading Card",
+    "effect": "If first discard of round has only 1 card, destroy it and earn $3",
+    "effect_balatroseeds": "If first discard of round has only 1 card, destroy it and earn $3",
+    "effect_wiki": "If first discard of round has only 1 card, destroy it and earn $3",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Economy",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Trading Card"
+  },
+  "j_tribe": {
+    "name": "The Tribe",
+    "effect": "2x Mult if played hand contains a Flush",
+    "effect_balatroseeds": "2x Mult when the hand contains a Flush",
+    "effect_wiki": "2x Mult if played hand contains a Flush",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Win a run without playing a Flush.",
+    "compat_copyable": "1",
+    "wiki_title": "The Tribe"
+  },
+  "j_triboulet": {
+    "name": "Triboulet",
+    "effect": "Played Kings and Queens each give 2x Mult when scored",
+    "effect_balatroseeds": "Played Kings and Queens each give x2 Mult when scoredArtwork: This card is animated, with Triboult hovering just above the blue card face.",
+    "effect_wiki": "Played Kings and Queens each give 2x Mult when scored",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Legendary",
+    "cost": "20 (cannot be found in shop)",
+    "type": "Multiplicative Mult",
+    "unlock": "Find this Joker from the Soul card.",
+    "compat_copyable": "1",
+    "wiki_title": "Triboulet"
+  },
+  "j_trio": {
+    "name": "The Trio",
+    "effect": "3x Mult if played hand contains a Three of a Kind",
+    "effect_balatroseeds": "x3 Mult when the hand contains a Three of a Kind",
+    "effect_wiki": "3x Mult if played hand contains a Three of a Kind",
+    "agreement": "equivalent",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Multiplicative Mult",
+    "unlock": "Win a run without playing a Three of a Kind.",
+    "compat_copyable": "1",
+    "wiki_title": "The Trio"
+  },
+  "j_troubadour": {
+    "name": "Troubadour",
+    "effect": "+2 hand size, -1 hand per round",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+2 hand size, -1 hand per round",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      -1.0,
+      2.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Win 5 consecutive rounds by playing only a single hand in each. (Discards are fine.)",
+    "compat_copyable": "0",
+    "wiki_title": "Troubadour"
+  },
+  "j_trousers": {
+    "name": "Spare Trousers",
+    "effect": "This Joker gains +2 Mult if played hand contains a Two Pair",
+    "effect_balatroseeds": "Gains +2 Mult if a scoring hand contains a Two Pair.Note: Starts at +0 Mult.",
+    "effect_wiki": "This Joker gains +2 Mult if played hand contains a Two Pair",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      2.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Spare Trousers"
+  },
+  "j_turtle_bean": {
+    "name": "Turtle Bean",
+    "effect": "+5 hand size, reduces by 1 each round",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+5 hand size, reduces by 1 each round",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0,
+      5.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "6",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "0",
+    "wiki_title": "Turtle Bean"
+  },
+  "j_vagabond": {
+    "name": "Vagabond",
+    "effect": "Create a Tarot card if hand is played with $4 or less",
+    "effect_balatroseeds": "Create a Tarot card if hand is played with $3 or less, if you have room",
+    "effect_wiki": "Create a Tarot card if hand is played with $4 or less",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      4.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Effect",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Vagabond"
+  },
+  "j_vampire": {
+    "name": "Vampire",
+    "effect": "This Joker gains 0.1x Mult per scoring Enhanced card played, removes card Enhancement",
+    "effect_balatroseeds": "Gains x0.2 Mult per Enhanced card played. Removes the Enhancement.",
+    "effect_wiki": "This Joker gains 0.1x Mult per scoring Enhanced card played, removes card Enhancement",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.1,
+      1.0
+    ],
+    "rarity": "Uncommon",
+    "cost": "7",
+    "type": "Multiplicative Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Vampire"
+  },
+  "j_walkie_talkie": {
+    "name": "Walkie Talkie",
+    "effect": "Each played 10 or 4 gives +10 Chips and +4 Mult when scored",
+    "effect_balatroseeds": "Each played 10 or 4 gives +10 Chips and +4 Mult when scored",
+    "effect_wiki": "Each played 10 or 4 gives +10 Chips and +4 Mult when scored",
+    "agreement": "agree",
+    "preferred": "balatroseeds",
+    "engine_numbers": [
+      4.0,
+      10.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Chips and Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Walkie Talkie"
+  },
+  "j_wee": {
+    "name": "Wee Joker",
+    "effect": "This Joker gains +8 Chips when each played 2 is scored",
+    "effect_balatroseeds": "This Joker gains +8 Chips when each played 2 is scored.Note: Starts at +10 Chips.",
+    "effect_wiki": "This Joker gains +8 Chips when each played 2 is scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      0.0,
+      8.0
+    ],
+    "rarity": "Rare",
+    "cost": "8",
+    "type": "Chips",
+    "unlock": "Win a run in 18 or fewer rounds.",
+    "compat_copyable": "1",
+    "wiki_title": "Wee Joker"
+  },
+  "j_wily": {
+    "name": "Wily Joker",
+    "effect": "+100 Chips if played hand contains a Three of a Kind",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+100 Chips if played hand contains a Three of a Kind",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      100.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Chips",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Wily Joker"
+  },
+  "j_wrathful_joker": {
+    "name": "Wrathful Joker",
+    "effect": "Played cards with Spade suit give +3 Mult when scored",
+    "effect_balatroseeds": "Played cards with Spade suit give +4 Mult when scored",
+    "effect_wiki": "Played cards with Spade suit give +3 Mult when scored",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      3.0
+    ],
+    "rarity": "Common",
+    "cost": "5",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Wrathful Joker"
+  },
+  "j_yorick": {
+    "name": "Yorick",
+    "effect": "This Joker gains 1x Mult every 23 [23] cards discarded",
+    "effect_balatroseeds": "x5 Mult, but alas, only after using 23 discardsArtwork: This card is animated, with Yorick hovering just above the yellow card face.",
+    "effect_wiki": "This Joker gains 1x Mult every 23 [23] cards discarded",
+    "agreement": "conflict",
+    "preferred": "wiki",
+    "engine_numbers": [
+      1.0,
+      23.0
+    ],
+    "rarity": "Legendary",
+    "cost": "20 (cannot be found in shop)",
+    "type": "Multiplicative Mult",
+    "unlock": "Find this Joker from the Soul card.",
+    "compat_copyable": "1",
+    "wiki_title": "Yorick"
+  },
+  "j_zany": {
+    "name": "Zany Joker",
+    "effect": "+12 Mult if played hand contains a Three of a Kind",
+    "effect_balatroseeds": "",
+    "effect_wiki": "+12 Mult if played hand contains a Three of a Kind",
+    "agreement": "filled",
+    "preferred": "wiki",
+    "engine_numbers": [
+      12.0
+    ],
+    "rarity": "Common",
+    "cost": "4",
+    "type": "Additive Mult",
+    "unlock": "Available from start.",
+    "compat_copyable": "1",
+    "wiki_title": "Zany Joker"
+  }
+}

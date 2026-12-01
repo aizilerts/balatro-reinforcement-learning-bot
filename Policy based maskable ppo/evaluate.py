@@ -6,6 +6,7 @@ import argparse
 import csv
 import json
 import statistics
+import zlib
 from collections import Counter
 from contextlib import nullcontext
 from pathlib import Path
@@ -27,6 +28,39 @@ DEFAULT_CONFIG = HERE / "config.json"
 
 def _base_env(env: Any) -> Any:
     return env.unwrapped
+
+
+def _reset_with_run_seed(env: Any, run_seed: str) -> tuple[Any, dict[str, Any]]:
+    """Reset Jackdaw with an exact string game seed and stable sampler RNG.
+
+    Gymnasium's reset API accepts integer seeds, while Balatro/Jackdaw run seeds
+    are strings.  The underlying Jackdaw wrapper supports a run-seed string via
+    EpisodeStarts, so temporarily provide that exact value while using a stable
+    integer seed for action-table sampling.
+    """
+    raw_env = _base_env(env)
+    starts = getattr(raw_env, "_starts", None)
+    if starts is None:
+        raise RuntimeError("Explicit string seeds require Jackdaw's direct Gymnasium environment")
+    sampler_seed = zlib.crc32(run_seed.encode("utf-8")) & 0x7FFFFFFF
+
+    class ExplicitStart:
+        def __init__(self, original: Any) -> None:
+            self.back_keys = original.back_keys
+            self.stakes = original.stakes
+
+        def next(self, seed: str | None = None) -> tuple[str, int, str]:
+            # The current experiment uses a single back and stake. If that is
+            # changed later, keep the choice reproducible for this run seed.
+            back_index = sampler_seed % len(self.back_keys)
+            stake_index = sampler_seed % len(self.stakes)
+            return self.back_keys[back_index], self.stakes[stake_index], run_seed
+
+    raw_env._starts = ExplicitStart(starts)
+    try:
+        return env.reset(seed=sampler_seed)
+    finally:
+        raw_env._starts = starts
 
 
 def _joker_keys(env: Any) -> list[str]:
@@ -139,11 +173,14 @@ $('prev').onclick=()=>{stop();at=Math.max(0,at-1);render()};$('next').onclick=()
 def episode(
     env: Any,
     model: MaskablePPO,
-    seed: int,
+    seed: int | str,
     trace_file: Any = None,
     replay_frames: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
-    obs, info = env.reset(seed=seed)
+    if isinstance(seed, str):
+        obs, info = _reset_with_run_seed(env, seed)
+    else:
+        obs, info = env.reset(seed=seed)
     if replay_frames is not None:
         replay_frames.append({
             "step": 0, "action": "Episode start", "reward": 0.0,
@@ -154,6 +191,8 @@ def episode(
     steps = 0
     mask_sizes: list[int] = []
     action_type_counts: Counter[str] = Counter()
+    action_counts_by_phase: dict[str, Counter[str]] = {}
+    action_counts_by_ante: dict[str, Counter[str]] = {}
     joker_acquisition_events: list[dict[str, Any]] = []
     terminated = truncated = False
     while not (terminated or truncated):
@@ -166,6 +205,11 @@ def episode(
         action_id = int(np.asarray(action).item())
         action_type = _action_type_name(env, action_id)
         action_type_counts[action_type] += 1
+        game = _base_env(env).game
+        phase = getattr(game.phase, "name", str(game.phase)).replace("_", " ").title()
+        ante = str(int(game.ante))
+        action_counts_by_phase.setdefault(phase, Counter())[action_type] += 1
+        action_counts_by_ante.setdefault(ante, Counter())[action_type] += 1
         action_text = _action_label(env, action_id) if replay_frames is not None or trace_file is not None else ""
         jokers_before = _joker_keys(env)
         obs, reward, terminated, truncated, info = env.step(action_id)
@@ -208,8 +252,22 @@ def episode(
         "refused": bool(info.get("balatro/refused", False)),
         "mean_legal_actions": statistics.fmean(mask_sizes) if mask_sizes else 0.0,
         "action_type_counts": dict(action_type_counts),
+        "action_counts_by_phase": {
+            key: dict(counts) for key, counts in action_counts_by_phase.items()
+        },
+        "action_counts_by_ante": {
+            key: dict(counts) for key, counts in action_counts_by_ante.items()
+        },
         "joker_acquisition_events": joker_acquisition_events,
     }
+
+
+def _aggregate_action_counts(rows: list[dict[str, Any]], field: str) -> dict[str, dict[str, int]]:
+    aggregate: dict[str, Counter[str]] = {}
+    for row in rows:
+        for group, counts in row.get(field, {}).items():
+            aggregate.setdefault(str(group), Counter()).update(counts)
+    return {group: dict(counts) for group, counts in aggregate.items()}
 
 
 def main() -> int:
@@ -217,12 +275,18 @@ def main() -> int:
     parser.add_argument("checkpoint", type=Path)
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--episodes", type=int)
-    parser.add_argument("--seed-start", type=int)
+    seed_group = parser.add_mutually_exclusive_group()
+    seed_group.add_argument("--seed-start", type=int)
+    seed_group.add_argument(
+        "--seed-prefix",
+        help="Evaluate named Balatro seeds formed as PREFIX plus a zero-padded index",
+    )
+    parser.add_argument("--seed-digits", type=int, default=4)
     parser.add_argument("--reward", choices=("blind_progress", "sparse", "shaped"))
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--record-actions", action="store_true")
     parser.add_argument("--record-replay", action="store_true", help="Write a standalone visual HTML replay")
-    parser.add_argument("--replay-seed", type=int, help="Seed to replay (defaults to the first evaluated seed)")
+    parser.add_argument("--replay-seed", help="Seed to replay (defaults to the first evaluated seed)")
     parser.add_argument(
         "--no-joker-features",
         action="store_true",
@@ -242,14 +306,29 @@ def main() -> int:
     config = json.loads(args.config.read_text(encoding="utf-8"))
     env_cfg, eval_cfg = config["environment"], config["evaluation"]
     episodes = args.episodes or int(eval_cfg["episodes"])
-    seed_start = args.seed_start if args.seed_start is not None else int(eval_cfg["seed_start"])
     if episodes < 1:
         parser.error("--episodes must be positive")
-    replay_seed = args.replay_seed
+    if args.seed_digits < 1:
+        parser.error("--seed-digits must be positive")
+    if args.seed_prefix is not None:
+        seeds: list[int | str] = [
+            f"{args.seed_prefix}{index:0{args.seed_digits}d}" for index in range(episodes)
+        ]
+        seed_start: int | str = seeds[0]
+    else:
+        numeric_start = args.seed_start if args.seed_start is not None else int(eval_cfg["seed_start"])
+        seeds = list(range(numeric_start, numeric_start + episodes))
+        seed_start = numeric_start
+    replay_seed: int | str | None = args.replay_seed
+    if replay_seed is not None and args.seed_prefix is None:
+        try:
+            replay_seed = int(replay_seed)
+        except ValueError:
+            parser.error("--replay-seed must be an integer unless --seed-prefix is used")
     if args.record_replay and replay_seed is None:
-        replay_seed = seed_start
-    if replay_seed is not None and not seed_start <= replay_seed < seed_start + episodes:
-        parser.error("--replay-seed must be within the evaluated seed range")
+        replay_seed = seeds[0]
+    if replay_seed is not None and replay_seed not in seeds:
+        parser.error("--replay-seed must be one of the evaluated seeds")
     reward_name = args.reward or eval_cfg.get("reward", "blind_progress")
     out_dir = args.output_dir or (args.checkpoint.parent / "evaluation")
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -278,7 +357,7 @@ def main() -> int:
     try:
         trace_context = trace_path.open("w", encoding="utf-8") if trace_path else nullcontext(None)
         with trace_context as trace:
-            for seed in range(seed_start, seed_start + episodes):
+            for seed in seeds:
                 frames = [] if seed == replay_seed else None
                 row = episode(env, model, seed, trace, frames)
                 rows.append(row)
@@ -300,7 +379,9 @@ def main() -> int:
     ]
     summary = {
         "checkpoint": str(args.checkpoint.resolve()), "reward": reward_name,
-        "seed_start": seed_start, "episodes": episodes,
+        "seed_start": seed_start, "seed_end": seeds[-1], "episodes": episodes,
+        "seed_prefix": args.seed_prefix,
+        "seed_digits": args.seed_digits if args.seed_prefix is not None else None,
         "joker_effect_features": not args.no_joker_features,
         "previous_action_sort_feature": not args.no_action_history,
         "candidate_action_features": not args.no_candidate_actions,
@@ -317,6 +398,8 @@ def main() -> int:
             "joker_pack_acquisitions": sum(event["action_type"] == "pick_pack_card" for event in joker_events),
         },
         "action_type_counts": dict(all_action_counts),
+        "action_counts_by_phase": _aggregate_action_counts(rows, "action_counts_by_phase"),
+        "action_counts_by_ante": _aggregate_action_counts(rows, "action_counts_by_ante"),
         "joker_acquisition_events": joker_events,
         "episode_results": rows,
         "action_trace": str(trace_path.resolve()) if trace_path else None,

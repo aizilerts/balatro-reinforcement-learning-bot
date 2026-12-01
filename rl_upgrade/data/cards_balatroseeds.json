@@ -1,0 +1,1868 @@
+[
+  {
+    "name": "The Fool (0)",
+    "effect": "Creates a copy of the last Tarot or Planet card used during this run (though it will not let you copy another copy of The Fool - that would be foolish)",
+    "image": "/cards/Tarot_Fool.png",
+    "id": 1
+  },
+  {
+    "name": "The Magician (I)",
+    "effect": "Enhances 1 selected card into a Lucky card",
+    "image": "/cards/Tarot_Magician.png",
+    "id": 2
+  },
+  {
+    "name": "The High Priestess (II)",
+    "effect": "Creates 2 random Planet cards, or less if there is insufficient space",
+    "image": "/cards/Tarot_High_Priestess.png",
+    "id": 3
+  },
+  {
+    "name": "The Empress (III)",
+    "effect": "Enhances 2 selected cards into Multi cards",
+    "image": "/cards/Tarot_Empress.png",
+    "id": 4
+  },
+  {
+    "name": "The Emperor (IV)",
+    "effect": "Creates 2 random Tarot cards, or less if there is insufficient space",
+    "image": "/cards/Tarot_Emperor.png",
+    "id": 5
+  },
+  {
+    "name": "The Hierophant (V)",
+    "effect": "Enhances 2 selected cards into Bonus cards",
+    "image": "/cards/Tarot_Hierophant.png",
+    "id": 6
+  },
+  {
+    "name": "The Lovers (VI)",
+    "effect": "Enhances 1 selected card into a Wild card",
+    "image": "/cards/Tarot_Lovers.png",
+    "id": 7
+  },
+  {
+    "name": "The Chariot (VII)",
+    "effect": "Enhances 1 selected card into a Steel card",
+    "image": "/cards/Tarot_Chariot.png",
+    "id": 8
+  },
+  {
+    "name": "Justice (VIII)",
+    "effect": "Enhances 1 selected card into a Glass card",
+    "image": "/cards/Tarot_Justice.png",
+    "id": 9
+  },
+  {
+    "name": "The Hermit (IX)",
+    "effect": "Doubles your money, up to $20 max",
+    "image": "/cards/Tarot_Hermit.png",
+    "id": 10
+  },
+  {
+    "name": "The Wheel of Fortune (X)",
+    "effect": "",
+    "image": "/cards/Tarot_Wheel.png",
+    "id": 11
+  },
+  {
+    "name": "Strength (XI)",
+    "effect": "Increases the rank of 2 selected cards by 1 (for example, 4 to 5, 10 to Jack)",
+    "image": "/cards/Tarot_Strength.png",
+    "id": 12
+  },
+  {
+    "name": "The Hanged Man (XII)",
+    "effect": "Destroys up to 2 selected cards",
+    "image": "/cards/Tarot_HangedMan.png",
+    "id": 13
+  },
+  {
+    "name": "Death (XIII)",
+    "effect": "With 2 cards selected, it converts the left card into a copy of the right card. (Cards can be rearranged in hand to get the desired left/right order.)",
+    "image": "/cards/Tarot_Death.png",
+    "id": 14
+  },
+  {
+    "name": "Temperance (XIV)",
+    "effect": "Gives the total selling value of all currently held Jokers (up to a max of $50)",
+    "image": "/cards/Tarot_Temperance.png",
+    "id": 15
+  },
+  {
+    "name": "The Devil (XV)",
+    "effect": "Enhances 1 selected card into a Gold card",
+    "image": "/cards/Tarot_Devil.png",
+    "id": 16
+  },
+  {
+    "name": "The Tower (XVI)",
+    "effect": "Enhances 1 selected card into a Stone card",
+    "image": "/cards/Tarot_Tower.png",
+    "id": 17
+  },
+  {
+    "name": "The Star (XVII)",
+    "effect": "Converts 3 selected cards to Diamonds. Their rank and upgrades are unchanged.",
+    "image": "/cards/Tarot_Star.png",
+    "id": 18
+  },
+  {
+    "name": "The Moon (XVIII)",
+    "effect": "Converts 3 selected cards to Clubs. Their rank and upgrades are unchanged.",
+    "image": "/cards/Tarot_Moon.png",
+    "id": 19
+  },
+  {
+    "name": "The Sun (XIX)",
+    "effect": "Converts 3 selected cards to Hearts. Their rank and upgrades are unchanged.",
+    "image": "/cards/Tarot_Sun.png",
+    "id": 20
+  },
+  {
+    "name": "Judgement (XX)",
+    "effect": "Creates a random Joker card, if there is sufficient space",
+    "image": "/cards/Tarot_Judgement.png",
+    "id": 21
+  },
+  {
+    "name": "The World (XXI)",
+    "effect": "Converts 3 selected cards to Spades. Their rank and upgrades are unchanged.",
+    "image": "/cards/Tarot_World.png",
+    "id": 22
+  },
+  {
+    "name": "Mercury",
+    "effect": "Levels up Pair by +1 Mult and +15 chips",
+    "image": "/cards/Planet_Mercury.png",
+    "id": 23
+  },
+  {
+    "name": "Venus",
+    "effect": "Levels up Three of a Kind by +2 Mult and +20 chips",
+    "image": "/cards/Planet_Venus.png",
+    "id": 24
+  },
+  {
+    "name": "Earth",
+    "effect": "Levels up Full House by +2 Mult and +25 chips",
+    "image": "/cards/Planet_Earth.png",
+    "id": 25
+  },
+  {
+    "name": "Mars",
+    "effect": "Levels up Four of a Kind by +3 Mult and +30 chips",
+    "image": "/cards/Planet_Mars.png",
+    "id": 26
+  },
+  {
+    "name": "Jupiter",
+    "effect": "Levels up Flush by +2 Mult and +15 chips",
+    "image": "/cards/Planet_Jupiter.png",
+    "id": 27
+  },
+  {
+    "name": "Saturn",
+    "effect": "Levels up Straight by +2 Mult and +30 chips",
+    "image": "/cards/Planet_Saturn.png",
+    "id": 28
+  },
+  {
+    "name": "Uranus",
+    "effect": "Levels up Two Pair by +1 Mult and +20 chips",
+    "image": "/cards/Planet_Uranus.png",
+    "id": 29
+  },
+  {
+    "name": "Neptune",
+    "effect": "Levels up Straight Flush by +3 Mult and +40 chips",
+    "image": "/cards/Planet_Neptune.png",
+    "id": 30
+  },
+  {
+    "name": "Pluto",
+    "effect": "Levels up High Card by +1 Mult and +10 chips",
+    "image": "/cards/Planet_Pluto.png",
+    "id": 31
+  },
+  {
+    "name": "Planet X",
+    "effect": "Levels up Five of a Kind by +3 Mult and +35 chips",
+    "image": "/cards/Planet_X.png",
+    "id": 32
+  },
+  {
+    "name": "Ceres",
+    "effect": "Levels up Flush House by +3 Mult and +40 chips",
+    "image": "/cards/Planet_Ceres.png",
+    "id": 33
+  },
+  {
+    "name": "Eris",
+    "effect": "Levels up Flush Five by +3 Mult and +40 chips",
+    "image": "/cards/Planet_Eris.png",
+    "id": 34
+  },
+  {
+    "name": "Familiar",
+    "effect": "Destroy 1 random card in your hand, but add 3 random Enhanced face cards instead",
+    "image": "/cards/Spectral_Familiar.png",
+    "id": 35
+  },
+  {
+    "name": "Grim",
+    "effect": "Destroy 1 random card in your hand, but add 2 random Enhanced Aces instead",
+    "image": "/cards/Spectral_Grim.png",
+    "id": 36
+  },
+  {
+    "name": "Incantation",
+    "effect": "Destroy 1 random card in your hand, but add 4 random Enhanced numbered cards instead",
+    "image": "/cards/Spectral_Incantation.png",
+    "id": 37
+  },
+  {
+    "name": "Talisman",
+    "effect": "Adds a Gold Seal to 1 selected card",
+    "image": "/cards/Spectral_Talisman.png",
+    "id": 38
+  },
+  {
+    "name": "Aura",
+    "effect": "Adds a Foil, Holographic, or Polychrome effect (determined at random) to 1 selected card in hand",
+    "image": "/cards/Spectral_Aura.png",
+    "id": 39
+  },
+  {
+    "name": "Wraith",
+    "effect": "Creates a random Rare Joker (must have room), but sets money to $0",
+    "image": "/cards/Spectral_Wraith.png",
+    "id": 40
+  },
+  {
+    "name": "Sigil",
+    "effect": "Converts every card in your hand to a single, random Suit",
+    "image": "/cards/Spectral_Sigil.png",
+    "id": 41
+  },
+  {
+    "name": "Ouija",
+    "effect": "Converts every card in your hand to a single, random Rank, but reduces total hand size by 1",
+    "image": "/cards/Spectral_Ouija.png",
+    "id": 42
+  },
+  {
+    "name": "Ectoplasm",
+    "effect": "Adds Negative to a random Joker, but reduces total hand size by 1",
+    "image": "/cards/Spectral_Ectoplasm.png",
+    "id": 43
+  },
+  {
+    "name": "Immolate",
+    "effect": "Destroys 5 random cards in hand, but gain $20",
+    "image": "/cards/Spectral_Immolate.png",
+    "id": 44
+  },
+  {
+    "name": "Ankh",
+    "effect": "Creates a copy of 1 of your Jokers at random, then destroys the others, leaving you with two identical Jokers. (Enhancements are also copied, except Negative)",
+    "image": "/cards/Spectral_Ankh.png",
+    "id": 45
+  },
+  {
+    "name": "Deja Vu",
+    "effect": "Adds a Red Seal to 1 selected card",
+    "image": "/cards/Spectral_Deja_Vu.png",
+    "id": 46
+  },
+  {
+    "name": "Hex",
+    "effect": "Adds Polychrome to a random Joker, and destroys the rest",
+    "image": "/cards/Spectral_Hex.png",
+    "id": 47
+  },
+  {
+    "name": "Trance",
+    "effect": "Adds a Blue Seal to 1 selected card",
+    "image": "/cards/Spectral_Trance.png",
+    "id": 48
+  },
+  {
+    "name": "Medium",
+    "effect": "Adds a Purple Seal to 1 selected card",
+    "image": "/cards/Spectral_Medium.png",
+    "id": 49
+  },
+  {
+    "name": "Cryptid",
+    "effect": "Creates 2 exact copies (including Enhancements) of a selected card in your hand",
+    "image": "/cards/Spectral_Cryptid.png",
+    "id": 50
+  },
+  {
+    "name": "The Soul",
+    "effect": "Creates a Legendary Joker, if you have room. (This can also occasionally be found in Tarot Packs as well as Spectral Packs.)Artwork: This card is animated, with the gem beating like a heart, or perhaps something inside is trying to break out...",
+    "image": "/cards/Spectral_Soul.png",
+    "id": 51
+  },
+  {
+    "name": "Black Hole",
+    "effect": "Upgrades every poker hand - including hands not yet discovered - by one level. (This can also occasionally be found in Celestial Packs as well as Spectral Packs.)",
+    "image": "/cards/Spectral_Black_Hole.png",
+    "id": 52
+  },
+  {
+    "name": "Overstock",
+    "effect": "The shop has an additional card slot",
+    "image": "/cards/Overstock.png",
+    "id": 53
+  },
+  {
+    "name": "Overstock Plus",
+    "effect": "The shop has an additional card slot, making it have 4 card slots in total",
+    "image": "/cards/Overstockplus.png",
+    "id": 54
+  },
+  {
+    "name": "Clearance Sale",
+    "effect": "All cards and booster packs in the shop are 25% off(Note: This also reduces the sell value of your present jokers)",
+    "image": "/cards/Clearancesale.png",
+    "id": 55
+  },
+  {
+    "name": "Liquidation",
+    "effect": "All cards and booster packs in the shop are 50% off(Note: This also reduces the sell value of your present jokers)",
+    "image": "/cards/Liquidation.png",
+    "id": 56
+  },
+  {
+    "name": "Hone",
+    "effect": "Foil, Holographic, and Polychrome cards appear 2x more often",
+    "image": "/cards/Voucher_Hone.png",
+    "id": 57
+  },
+  {
+    "name": "Glow Up",
+    "effect": "Foil, Holographic, and Polychrome cards appear 4x more often",
+    "image": "/cards/Voucher_Glow_Up.png",
+    "id": 58
+  },
+  {
+    "name": "Reroll Surplus",
+    "effect": "Rerolls cost $2 less",
+    "image": "/cards/Voucher_Reroll_Surplus.png",
+    "id": 59
+  },
+  {
+    "name": "Reroll Glut",
+    "effect": "Rerolls cost $2 less",
+    "image": "/cards/Voucher_Reroll_Glut.png",
+    "id": 60
+  },
+  {
+    "name": "Crystal Ball",
+    "effect": "Empty",
+    "image": "/cards/Voucher_Crystal_Ball.png",
+    "id": 61
+  },
+  {
+    "name": "Omen Globe",
+    "effect": "Spectral cards may appear in Arcana Booster Packs",
+    "image": "/cards/Voucher_Omen_Globe.png",
+    "id": 62
+  },
+  {
+    "name": "Telescope",
+    "effect": "Celestial Packs always contain the Planet card for your most played poker hand in this run",
+    "image": "/cards/Voucher_Telescope.png",
+    "id": 63
+  },
+  {
+    "name": "Observatory",
+    "effect": "Planet cards in your Consumables area give x1.5 Mult for their specified hand",
+    "image": "/cards/Voucher_Observatory.png",
+    "id": 64
+  },
+  {
+    "name": "Grabber",
+    "effect": "Permanently gain +1 hand per round",
+    "image": "/cards/Voucher_Grabber.png",
+    "id": 65
+  },
+  {
+    "name": "Nacho Tong",
+    "effect": "Permanently gain +1 hand per round",
+    "image": "/cards/Voucher_Nacho_Tong.png",
+    "id": 66
+  },
+  {
+    "name": "Wasteful",
+    "effect": "Permanently gain +1 discard per round",
+    "image": "/cards/Voucher_Wasteful.png",
+    "id": 67
+  },
+  {
+    "name": "Recyclomancy",
+    "effect": "Permanently gain +1 discard per round",
+    "image": "/cards/Voucher_Recyclomancy.png",
+    "id": 68
+  },
+  {
+    "name": "Tarot Merchant",
+    "effect": "Tarot cards appear 2x more frequently in the shop",
+    "image": "/cards/Voucher_Tarot_Merchant.png",
+    "id": 69
+  },
+  {
+    "name": "Tarot Tycoon",
+    "effect": "Tarot cards appear 4x more frequently in the shop",
+    "image": "/cards/Voucher_Tarot_Tycoon.png",
+    "id": 70
+  },
+  {
+    "name": "Planet Merchant",
+    "effect": "Planet cards appear 2x more frequently in the shop",
+    "image": "/cards/Voucher_Planet_Merchant.png",
+    "id": 71
+  },
+  {
+    "name": "Planet Tycoon",
+    "effect": "Planet cards appear 4x more frequently in the shop",
+    "image": "/cards/Voucher_Planet_Tycoon.png",
+    "id": 72
+  },
+  {
+    "name": "Seed Money",
+    "effect": "Raise the cap on interest earned per round to $10",
+    "image": "/cards/Voucher_Seed_Money.png",
+    "id": 73
+  },
+  {
+    "name": "Money Tree",
+    "effect": "Raise the cap on interest earned per round to $20",
+    "image": "/cards/Voucher_Money_Tree.png",
+    "id": 74
+  },
+  {
+    "name": "Blank",
+    "effect": "Does nothing.",
+    "image": "/cards/Voucher_Blank.png",
+    "id": 75
+  },
+  {
+    "name": "Antimatter",
+    "effect": "Empty",
+    "image": "/cards/Voucher_Antimatter.png",
+    "id": 76
+  },
+  {
+    "name": "Magic Trick",
+    "effect": "Playing Cards can be purchased individually from the shop",
+    "image": "/cards/Voucher_Magic_Trick.png",
+    "id": 77
+  },
+  {
+    "name": "Illusion",
+    "effect": "Cards bought from the shop can have an enhancement, edition, and/or seal",
+    "image": "/cards/Illusion.png",
+    "id": 78
+  },
+  {
+    "name": "Hieroglyph",
+    "effect": "-1 Ante, but also -1 hand per round",
+    "image": "/cards/Voucher_Hieroglyph.png",
+    "id": 79
+  },
+  {
+    "name": "Petroglyph",
+    "effect": "-1 Ante, but also -1 discard per round",
+    "image": "/cards/Voucher_Petroglyph.png",
+    "id": 80
+  },
+  {
+    "name": "Director's Cut",
+    "effect": "Reroll the Boss Blind once per Ante, costing $10 per roll",
+    "image": "/cards/Voucher_Director%27s_Cut.png",
+    "id": 81
+  },
+  {
+    "name": "Retcon",
+    "effect": "Reroll the Boss Blind unlimited times, costing $10 per roll",
+    "image": "/cards/Voucher_Retcon.png",
+    "id": 82
+  },
+  {
+    "name": "Paint Brush",
+    "effect": "Empty",
+    "image": "/cards/Voucher_Paint_Brush.png",
+    "id": 83
+  },
+  {
+    "name": "Palette",
+    "effect": "Empty",
+    "image": "/cards/Palette.png",
+    "id": 84
+  },
+  {
+    "name": "Joker",
+    "effect": "None",
+    "image": "/cards/Joker.png",
+    "id": 85
+  },
+  {
+    "name": "Greedy Joker",
+    "effect": "Played cards with Diamond suit give +4 Mult when scored",
+    "image": "/cards/Greedy_Joker.png",
+    "id": 86
+  },
+  {
+    "name": "Lusty Joker",
+    "effect": "Played cards with Heart suit give +4 Mult when scored",
+    "image": "/cards/Lusty_Joker.png",
+    "id": 87
+  },
+  {
+    "name": "Wrathful Joker",
+    "effect": "Played cards with Spade suit give +4 Mult when scored",
+    "image": "/cards/Wrathful_Joker.png",
+    "id": 88
+  },
+  {
+    "name": "Gluttonous Joker",
+    "effect": "Played cards with Club suit give +4 Mult when scored",
+    "image": "/cards/Gluttonous_Joker.png",
+    "id": 89
+  },
+  {
+    "name": "Jolly Joker",
+    "effect": "None",
+    "image": "/cards/Jolly_Joker.png",
+    "id": 90
+  },
+  {
+    "name": "Zany Joker",
+    "effect": "None",
+    "image": "/cards/Zany_Joker.png",
+    "id": 91
+  },
+  {
+    "name": "Mad Joker",
+    "effect": "None",
+    "image": "/cards/Mad_Joker.png",
+    "id": 92
+  },
+  {
+    "name": "Crazy Joker",
+    "effect": "None",
+    "image": "/cards/Crazy_Joker.png",
+    "id": 93
+  },
+  {
+    "name": "Droll Joker",
+    "effect": "None",
+    "image": "/cards/Droll_Joker.png",
+    "id": 94
+  },
+  {
+    "name": "Sly Joker",
+    "effect": "None",
+    "image": "/cards/Sly_Joker.png",
+    "id": 95
+  },
+  {
+    "name": "Wily Joker",
+    "effect": "None",
+    "image": "/cards/Wily_Joker.png",
+    "id": 96
+  },
+  {
+    "name": "Clever Joker",
+    "effect": "None",
+    "image": "/cards/Clever_Joker.png",
+    "id": 97
+  },
+  {
+    "name": "Devious Joker",
+    "effect": "None",
+    "image": "/cards/Devious_Joker.png",
+    "id": 98
+  },
+  {
+    "name": "Crafty Joker",
+    "effect": "None",
+    "image": "/cards/Crafty_Joker.png",
+    "id": 99
+  },
+  {
+    "name": "Half Joker",
+    "effect": "None",
+    "image": "/cards/Half_Joker.png",
+    "id": 100
+  },
+  {
+    "name": "Joker Stencil",
+    "effect": "x1 Mult for each empty Joker slot.Note: Joker Stencil also counts as an empty slot.",
+    "image": "/cards/Joker_Stencil.png",
+    "id": 101
+  },
+  {
+    "name": "Four Fingers",
+    "effect": "All Flushes and Straights can be made with 4 cards.Note: The fifth card is scored if it is part of the flush or straight, or ignored otherwise.",
+    "image": "/cards/Four_Fingers.png",
+    "id": 102
+  },
+  {
+    "name": "Mime",
+    "effect": "Retrigger all card 'held in hand' abilities",
+    "image": "/cards/Mime.png",
+    "id": 103
+  },
+  {
+    "name": "Credit Card",
+    "effect": "Go up to -$20 in debt",
+    "image": "/cards/Credit_Card.png",
+    "id": 104
+  },
+  {
+    "name": "Ceremonial Dagger",
+    "effect": "When Blind is selected, destroy Joker to the right and permanently add double its sell value to this Mult",
+    "image": "/cards/Ceremonial_Dagger.png",
+    "id": 105
+  },
+  {
+    "name": "Banner",
+    "effect": "None",
+    "image": "/cards/Banner.png",
+    "id": 106
+  },
+  {
+    "name": "Mystic Summit",
+    "effect": "None",
+    "image": "/cards/Mystic_Summit.png",
+    "id": 107
+  },
+  {
+    "name": "Marble Joker",
+    "effect": "Adds one Stone card to the deck when Blind is selected",
+    "image": "/cards/Marble_Joker.png",
+    "id": 108
+  },
+  {
+    "name": "Loyalty Card",
+    "effect": "x4 Mult every 6 hands played. (Bonus only applies on every 6th hand played.)",
+    "image": "/cards/Loyalty_Card.png",
+    "id": 109
+  },
+  {
+    "name": "8 Ball",
+    "effect": "Creates a Planet card (if you have room) when the played hand holds at least two 8s.",
+    "image": "/cards/8_Ball.png",
+    "id": 110
+  },
+  {
+    "name": "Misprint",
+    "effect": "Adds a random Mult between 0 and 23 inclusive.Note: The descriptor is constantly changing and glitching to represent this.",
+    "image": "/cards/Misprint.png",
+    "id": 111
+  },
+  {
+    "name": "Dusk",
+    "effect": "Retrigger all played cards in final hand of round",
+    "image": "/cards/Dusk.png",
+    "id": 112
+  },
+  {
+    "name": "Raised Fist",
+    "effect": "Adds double the rank of lowest card held in hand to Mult.",
+    "image": "/cards/Raised_Fist.png",
+    "id": 113
+  },
+  {
+    "name": "Chaos the Clown",
+    "effect": "1 free reroll per shop",
+    "image": "/cards/Chaos_the_Clown.png",
+    "id": 114
+  },
+  {
+    "name": "Fibonacci",
+    "effect": "Each played Ace, 2, 3, 5, and 8 gives +8 Mult when scored.",
+    "image": "/cards/Fibonacci.png",
+    "id": 115
+  },
+  {
+    "name": "Steel Joker",
+    "effect": "This Joker gains x0.25 Mult for each Steel Card in your full deck",
+    "image": "/cards/Steel_Joker.png",
+    "id": 116
+  },
+  {
+    "name": "Scary Face",
+    "effect": "Played face cards give +30 chips when scored",
+    "image": "/cards/Scary_Face.png",
+    "id": 117
+  },
+  {
+    "name": "Abstract Joker",
+    "effect": "None",
+    "image": "/cards/Abstract_Joker.png",
+    "id": 118
+  },
+  {
+    "name": "Delayed Gratification",
+    "effect": "Earn $2 per discard if no discards are used by end of the round",
+    "image": "/cards/Delayed_Gratification.png",
+    "id": 119
+  },
+  {
+    "name": "Hack",
+    "effect": "Retriggers each played 2, 3, 4, and 5",
+    "image": "/cards/Hack.png",
+    "id": 120
+  },
+  {
+    "name": "Pareidolia",
+    "effect": "All cards are considered face cards.Note: They keep their normal ranks and scoring values.",
+    "image": "/cards/Pareidolia.png",
+    "id": 121
+  },
+  {
+    "name": "Gros Michel",
+    "effect": "None",
+    "image": "/cards/Gros_Michel.png",
+    "id": 122
+  },
+  {
+    "name": "Even Steven",
+    "effect": "Played cards with even rank give +4 Mult when scoredNote: Even ranks are 2, 4, 6, 8 and 10.",
+    "image": "/cards/Even_Steven.png",
+    "id": 123
+  },
+  {
+    "name": "Odd Todd",
+    "effect": "Played cards with odd rank give +30 Chips when scoredNote: Odd ranks are Ace, 3, 5, 7 and 9.",
+    "image": "/cards/Odd_Todd.png",
+    "id": 124
+  },
+  {
+    "name": "Scholar",
+    "effect": "Played Aces give +20 Chips and +4 Mult when scored",
+    "image": "/cards/Scholar.png",
+    "id": 125
+  },
+  {
+    "name": "Business Card",
+    "effect": "Played face cards have a 1 in 2 chance to give $2 when scored.",
+    "image": "/cards/Business_Card.png",
+    "id": 126
+  },
+  {
+    "name": "Supernova",
+    "effect": "Adds the number of times poker hand has been played to Mult",
+    "image": "/cards/Supernova.png",
+    "id": 127
+  },
+  {
+    "name": "Ride the Bus",
+    "effect": "None",
+    "image": "/cards/Ride_the_Bus.png",
+    "id": 128
+  },
+  {
+    "name": "Space Joker",
+    "effect": "1 in 4 chance to upgrade the level of played poker hand, before it's scored.",
+    "image": "/cards/Space_Joker.png",
+    "id": 129
+  },
+  {
+    "name": "Egg",
+    "effect": "Gains $3 of sell value at end of round",
+    "image": "/cards/Egg.png",
+    "id": 130
+  },
+  {
+    "name": "Burglar",
+    "effect": "When Blind is selected, gain +3 Hands and lose all discards",
+    "image": "/cards/Burglar.png",
+    "id": 131
+  },
+  {
+    "name": "Blackboard",
+    "effect": "x3 Mult if all cards held in hand are Spades or Clubs",
+    "image": "/cards/Blackboard.png",
+    "id": 132
+  },
+  {
+    "name": "Runner",
+    "effect": "Gains +10 Chips if played hand contains a Straight.",
+    "image": "/cards/Runner.png",
+    "id": 133
+  },
+  {
+    "name": "Ice Cream",
+    "effect": "None",
+    "image": "/cards/Ice_Cream.png",
+    "id": 134
+  },
+  {
+    "name": "DNA",
+    "effect": "If first hand of round has only 1 card, add a permanent copy to deck and draw it to hand",
+    "image": "/cards/DNA.png",
+    "id": 135
+  },
+  {
+    "name": "Splash",
+    "effect": "Every played card counts in scoring",
+    "image": "/cards/Splash.png",
+    "id": 136
+  },
+  {
+    "name": "Blue Joker",
+    "effect": "None",
+    "image": "/cards/Blue_Joker.png",
+    "id": 137
+  },
+  {
+    "name": "Sixth Sense",
+    "effect": "If first played hand of the round is a single 6, destroy it and create a Spectral card, if you have room",
+    "image": "/cards/Sixth_Sense.png",
+    "id": 138
+  },
+  {
+    "name": "Constellation",
+    "effect": "Gains x0.1 Mult per Planet card used",
+    "image": "/cards/Constellation.png",
+    "id": 139
+  },
+  {
+    "name": "Hiker",
+    "effect": "Every played card permanently gains +4 Chips when scored (until end of run)",
+    "image": "/cards/Hiker.png",
+    "id": 140
+  },
+  {
+    "name": "Faceless Joker",
+    "effect": "Earn $5 if 3 or more face cards are discarded at the same time",
+    "image": "/cards/Faceless_Joker.png",
+    "id": 141
+  },
+  {
+    "name": "Green Joker",
+    "effect": "None",
+    "image": "/cards/Green_Joker.png",
+    "id": 142
+  },
+  {
+    "name": "Superposition",
+    "effect": "Create a Tarot card if poker hand contains an Ace and a Straight, if you have room",
+    "image": "/cards/Superposition.png",
+    "id": 143
+  },
+  {
+    "name": "To Do List",
+    "effect": "Earn $5 if poker hand is a specific poker hand. The poker hand changes on every payout.",
+    "image": "/cards/To_Do_List.png",
+    "id": 144
+  },
+  {
+    "name": "Cavendish",
+    "effect": "x3 Mult, but 1 in 1000 chance this card is destroyed at the end of round.",
+    "image": "/cards/Cavendish.png",
+    "id": 145
+  },
+  {
+    "name": "Card Sharp",
+    "effect": "x3 Mult if played poker hand has already been played this round",
+    "image": "/cards/Card_Sharp.png",
+    "id": 146
+  },
+  {
+    "name": "Red Card",
+    "effect": "Starting at +0 Mult, gains +3 Mult when any Booster pack is skipped.",
+    "image": "/cards/Red_Card.png",
+    "id": 147
+  },
+  {
+    "name": "Madness",
+    "effect": "When Blind is selected, gain X0.5 Mult and destroy a random Joker",
+    "image": "/cards/Madness.png",
+    "id": 148
+  },
+  {
+    "name": "Square Joker",
+    "effect": "Gains +4 Chips if played hand contains exactly four cards",
+    "image": "/cards/Square_Joker.png",
+    "id": 149
+  },
+  {
+    "name": "Séance",
+    "effect": "If poker hand is a Straight Flush, create a random Spectral card, if you have room",
+    "image": "/cards/Spectral_Seance.png",
+    "id": 150
+  },
+  {
+    "name": "Riff-Raff",
+    "effect": "When Blind is selected, create up to 2 Common Jokers, if you have room",
+    "image": "/cards/Riff-Raff.png",
+    "id": 151
+  },
+  {
+    "name": "Vampire",
+    "effect": "Gains x0.2 Mult per Enhanced card played. Removes the Enhancement.",
+    "image": "/cards/Vampire.png",
+    "id": 152
+  },
+  {
+    "name": "Shortcut",
+    "effect": "Straights can be made with gaps of 1 rank. There can be multiple gaps in a Straight.Note: For example, 2 3 5 7 8 now works as a Straight, with its two 1-rank gaps.",
+    "image": "/cards/Shortcut.png",
+    "id": 153
+  },
+  {
+    "name": "Hologram",
+    "effect": "Gains x0.25 Mult per playing card added to your deck.Note: starts at x1 Mult.",
+    "image": "/cards/Hologram.png",
+    "id": 154
+  },
+  {
+    "name": "Vagabond",
+    "effect": "Create a Tarot card if hand is played with $3 or less, if you have room",
+    "image": "/cards/Vagabond.png",
+    "id": 155
+  },
+  {
+    "name": "Baron",
+    "effect": "Each King held in hand gives x1.5 Mult",
+    "image": "/cards/Baron.png",
+    "id": 156
+  },
+  {
+    "name": "Cloud 9",
+    "effect": "Earn $1 for each 9 in your complete deck at end of round",
+    "image": "/cards/Cloud_9.png",
+    "id": 157
+  },
+  {
+    "name": "Rocket",
+    "effect": "Earn $1 at the end of round. Gains $2 when Boss Blind is defeated",
+    "image": "/cards/Rocket.png",
+    "id": 158
+  },
+  {
+    "name": "Obelisk",
+    "effect": "x0.2 Mult per consecutive hand played without playing your most played poker hand.Note: starts at x1 Mult. If you play any of your most-played hands, including ties, it resets to x1 Mult.",
+    "image": "/cards/Obelisk.png",
+    "id": 159
+  },
+  {
+    "name": "Midas Mask",
+    "effect": "All face cards become Gold cards when played",
+    "image": "/cards/Midas_Mask.png",
+    "id": 160
+  },
+  {
+    "name": "Luchador",
+    "effect": "Sell this card to disable the current Boss BlindNote: must be sold during the fight.",
+    "image": "/cards/Luchador.png",
+    "id": 161
+  },
+  {
+    "name": "Photograph",
+    "effect": "First played face card gives x2 Mult when scored",
+    "image": "/cards/Photograph.png",
+    "id": 162
+  },
+  {
+    "name": "Gift Card",
+    "effect": "Adds $1 to the sell value of every Joker and Consumable card at the end of round",
+    "image": "/cards/Gift_Card.png",
+    "id": 163
+  },
+  {
+    "name": "Turtle Bean",
+    "effect": "None",
+    "image": "/cards/Turtle_Bean.png",
+    "id": 164
+  },
+  {
+    "name": "Erosion",
+    "effect": "None",
+    "image": "/cards/Erosion.png",
+    "id": 165
+  },
+  {
+    "name": "Reserved Parking",
+    "effect": "Each face card held in hand has a 1 in 2 chance to give $1",
+    "image": "/cards/Reserved_Parking.png",
+    "id": 166
+  },
+  {
+    "name": "Mail-In Rebate",
+    "effect": "Earn $3 for each discarded card of a random rank. Rank changes every round.",
+    "image": "/cards/Mail-In_Rebate.png",
+    "id": 167
+  },
+  {
+    "name": "To The Moon",
+    "effect": "Earn an extra $1 of interest for every $5 you have at the end of round",
+    "image": "/cards/To_the_Moon.png",
+    "id": 168
+  },
+  {
+    "name": "Hallucination",
+    "effect": "When any Booster Pack is opened, there is a 1 in 2 chance of creating a random Tarot card, if you have room",
+    "image": "/cards/Hallucination.png",
+    "id": 169
+  },
+  {
+    "name": "Fortune Teller",
+    "effect": "None",
+    "image": "/cards/Fortune_Teller.png",
+    "id": 170
+  },
+  {
+    "name": "Juggler",
+    "effect": "None",
+    "image": "/cards/Juggler.png",
+    "id": 171
+  },
+  {
+    "name": "Drunkard",
+    "effect": "None",
+    "image": "/cards/Drunkard.png",
+    "id": 172
+  },
+  {
+    "name": "Stone Joker",
+    "effect": "This Joker gains +25 Chips for each Stone Card in your full deck",
+    "image": "/cards/Stone_Joker.png",
+    "id": 173
+  },
+  {
+    "name": "Golden Joker",
+    "effect": "Earn $4 at the end of each round",
+    "image": "/cards/Golden_Joker.png",
+    "id": 174
+  },
+  {
+    "name": "Lucky Cat",
+    "effect": "",
+    "image": "/cards/Lucky_Cat.png",
+    "id": 175
+  },
+  {
+    "name": "Baseball Card",
+    "effect": "Uncommon Jokers each give X1.5 Mult.Note: This effect happens as each Uncommon Joker is activated, after scoring.",
+    "image": "/cards/Baseball_Card.png",
+    "id": 176
+  },
+  {
+    "name": "Bull",
+    "effect": "None",
+    "image": "/cards/Bull.png",
+    "id": 177
+  },
+  {
+    "name": "Diet Cola",
+    "effect": "Sell this card to create a free Double Tag",
+    "image": "/cards/Diet_Cola.png",
+    "id": 178
+  },
+  {
+    "name": "Trading Card",
+    "effect": "If first discard of round has only 1 card, destroy it and earn $3",
+    "image": "/cards/Trading_Card.png",
+    "id": 179
+  },
+  {
+    "name": "Flash Card",
+    "effect": "None",
+    "image": "/cards/Flash_Card.png",
+    "id": 180
+  },
+  {
+    "name": "Popcorn",
+    "effect": "Starts at +20 Mult, but -4 Mult for each round played.Note: When it reaches +0 Mult, the popcorn is empty and destroys itself.",
+    "image": "/cards/Popcorn.png",
+    "id": 181
+  },
+  {
+    "name": "Spare Trousers",
+    "effect": "Gains +2 Mult if a scoring hand contains a Two Pair.Note: Starts at +0 Mult.",
+    "image": "/cards/Spare_Trousers.png",
+    "id": 182
+  },
+  {
+    "name": "Ancient Joker",
+    "effect": "x1.5 Mult for each card played of a specific suit. The suit changes at the end of each round",
+    "image": "/cards/Ancient_Joker.png",
+    "id": 183
+  },
+  {
+    "name": "Ramen",
+    "effect": "Gives x2 Mult. Loses x0.01 Mult for per card discarded (for any reason)",
+    "image": "/cards/Ramen.png",
+    "id": 184
+  },
+  {
+    "name": "Walkie Talkie",
+    "effect": "Each played 10 or 4 gives +10 Chips and +4 Mult when scored",
+    "image": "/cards/Walkie_Talkie.png",
+    "id": 185
+  },
+  {
+    "name": "Seltzer",
+    "effect": "Retrigger all cards played for the next 10 handsNote: when the seltzer is empty, this Joker removes itself.",
+    "image": "/cards/Seltzer.png",
+    "id": 186
+  },
+  {
+    "name": "Castle",
+    "effect": "This Joker gains +3 Chips per discarded card from a random Suit. The suit changes every round.",
+    "image": "/cards/Castle.png",
+    "id": 187
+  },
+  {
+    "name": "Smiley Face",
+    "effect": "Played face cards give +4 Mult when scored",
+    "image": "/cards/Smiley_Face.png",
+    "id": 188
+  },
+  {
+    "name": "Campfire",
+    "effect": "This Joker gains x0.5 Mult for each card sold, resets when Boss Blind is defeated.Note: starts at and resets to x1 Mult.",
+    "image": "/cards/Campfire.png",
+    "id": 189
+  },
+  {
+    "name": "Golden Ticket",
+    "effect": "Played Gold cards earn $3 when scored",
+    "image": "/cards/Golden_Ticket.png",
+    "id": 190
+  },
+  {
+    "name": "Mr. Bones",
+    "effect": "Prevents Death if Chips scored are at least 25% of the value required to beat the blind. Self Destructs after it saves you.",
+    "image": "/cards/Mr._Bones.png",
+    "id": 191
+  },
+  {
+    "name": "Acrobat",
+    "effect": "x3 Mult on the final hand of the round",
+    "image": "/cards/Acrobat.png",
+    "id": 192
+  },
+  {
+    "name": "Sock and Buskin",
+    "effect": "Retriggers all face cards an additional time.",
+    "image": "/cards/Sock_and_Buskin.png",
+    "id": 193
+  },
+  {
+    "name": "Swashbuckler",
+    "effect": "Adds the sell value of all owned Jokers left of this card to Mult",
+    "image": "/cards/Swashbuckler.png",
+    "id": 194
+  },
+  {
+    "name": "Troubadour",
+    "effect": "None",
+    "image": "/cards/Troubadour.png",
+    "id": 195
+  },
+  {
+    "name": "Certificate",
+    "effect": "When round begins, add a random playing card with a random seal to your hand",
+    "image": "/cards/Certificate.png",
+    "id": 196
+  },
+  {
+    "name": "Smeared Joker",
+    "effect": "Hearts and Diamonds count as the same suit, Spades and Clubs count as the same suit",
+    "image": "/cards/Smeared_Joker.png",
+    "id": 197
+  },
+  {
+    "name": "Throwback",
+    "effect": "x0.25 Mult for each Blind skipped this runNote: Starts at x1 Mult",
+    "image": "/cards/Throwback.png",
+    "id": 198
+  },
+  {
+    "name": "Hanging Chad",
+    "effect": "Retrigger the first played card used in scoring",
+    "image": "/cards/Hanging_Chad.png",
+    "id": 199
+  },
+  {
+    "name": "Rough Gem",
+    "effect": "Played cards with Diamond suit earn $1 when scored",
+    "image": "/cards/Rough_Gem.png",
+    "id": 200
+  },
+  {
+    "name": "Bloodstone",
+    "effect": "1 in 3 chance for played cards with Heart suit to give x2 Mult when scored",
+    "image": "/cards/Bloodstone.png",
+    "id": 201
+  },
+  {
+    "name": "Arrowhead",
+    "effect": "Played cards with Spade suit give +50 Chips when scored",
+    "image": "/cards/Arrowhead.png",
+    "id": 202
+  },
+  {
+    "name": "Onyx Agate",
+    "effect": "Played cards with Club suit give +8 Mult when scored",
+    "image": "/cards/Onyx_Agate.png",
+    "id": 203
+  },
+  {
+    "name": "Glass Joker",
+    "effect": "Gain x0.5 Mult for each Glass Card that is destroyedNote: Starts at x1 Mult",
+    "image": "/cards/Glass_Joker.png",
+    "id": 204
+  },
+  {
+    "name": "Showman",
+    "effect": "Joker, Tarot, Planet, and Spectral cards may appear multiple times",
+    "image": "/cards/Showman.png",
+    "id": 205
+  },
+  {
+    "name": "Flower Pot",
+    "effect": "x3 Mult if played hand has a scoring Diamond card, Club card, Heart card, and Spade card.Note: Wild cards do not count as all four suits for this, but a wild card will count as any single suit in order to complete the joker's requirements.",
+    "image": "/cards/Flower_Pot.png",
+    "id": 206
+  },
+  {
+    "name": "Blueprint",
+    "effect": "Copies ability of Joker to the right",
+    "image": "/cards/Blueprint.png",
+    "id": 207
+  },
+  {
+    "name": "Wee Joker",
+    "effect": "This Joker gains +8 Chips when each played 2 is scored.Note: Starts at +10 Chips.",
+    "image": "/cards/Wee_Joker.png",
+    "id": 208
+  },
+  {
+    "name": "Merry Andy",
+    "effect": "None",
+    "image": "/cards/Merry_Andy.png",
+    "id": 209
+  },
+  {
+    "name": "Oops! All 6s",
+    "effect": "Doubles all probabilities.Note: For example, a 1 in 3 chance becomes a 2 in 3 chance, and a 1 in 1000 chance becomes a 2 in 1000 chance.",
+    "image": "/cards/Oops%21_All_6s.png",
+    "id": 210
+  },
+  {
+    "name": "The Idol",
+    "effect": "x2 Mult when a random, specific card is scored. Card changes every round.Note: for example, the card may be an Ace of Spades, or 7 of Diamonds.",
+    "image": "/cards/The_Idol.png",
+    "id": 211
+  },
+  {
+    "name": "Seeing Double",
+    "effect": "x2 Mult if played hand has a scoring Club card and a scoring card of any other suit",
+    "image": "/cards/Seeing_Double.png",
+    "id": 212
+  },
+  {
+    "name": "Matador",
+    "effect": "Earn $8 if the played hand triggers the Boss Blind's ability",
+    "image": "/cards/Matador.png",
+    "id": 213
+  },
+  {
+    "name": "Hit the Road",
+    "effect": "Gains x0.5 Mult for every Jack discarded this round",
+    "image": "/cards/Hit_the_Road.png",
+    "id": 214
+  },
+  {
+    "name": "The Duo",
+    "effect": "x2 Mult when the hand contains a Pair",
+    "image": "/cards/The_Duo.png",
+    "id": 215
+  },
+  {
+    "name": "The Trio",
+    "effect": "x3 Mult when the hand contains a Three of a Kind",
+    "image": "/cards/The_Trio.png",
+    "id": 216
+  },
+  {
+    "name": "The Family",
+    "effect": "x4 Mult when the hand contains Four of a Kind",
+    "image": "/cards/The_Family.png",
+    "id": 217
+  },
+  {
+    "name": "The Order",
+    "effect": "x3 Mult if played hand contains a Straight",
+    "image": "/cards/The_Order.png",
+    "id": 218
+  },
+  {
+    "name": "The Tribe",
+    "effect": "2x Mult when the hand contains a Flush",
+    "image": "/cards/The_Tribe.png",
+    "id": 219
+  },
+  {
+    "name": "Stuntman",
+    "effect": "None",
+    "image": "/cards/Stuntman.png",
+    "id": 220
+  },
+  {
+    "name": "Invisible Joker",
+    "effect": "After three rounds, sell this Joker to duplicate a random JokerNote: Removes Negative from the copy",
+    "image": "/cards/Invisible_Joker.png",
+    "id": 221
+  },
+  {
+    "name": "Brainstorm",
+    "effect": "Copies the ability of leftmost Joker",
+    "image": "/cards/Brainstorm.png",
+    "id": 222
+  },
+  {
+    "name": "Satellite",
+    "effect": "Gain $1 at the end of round for every unique Planet Card used this run",
+    "image": "/cards/Satellite.png",
+    "id": 223
+  },
+  {
+    "name": "Shoot the Moon",
+    "effect": "None",
+    "image": "/cards/Shoot_the_Moon.png",
+    "id": 224
+  },
+  {
+    "name": "Driver's License",
+    "effect": "x3 Mult if you have at least 16 enhanced cards",
+    "image": "/cards/Driver%27s_License.png",
+    "id": 225
+  },
+  {
+    "name": "Cartomancer",
+    "effect": "Create a Tarot whenever Blind is selected, if there is room",
+    "image": "/cards/Cartomancer.png",
+    "id": 226
+  },
+  {
+    "name": "Astronomer",
+    "effect": "All Planet cards and Celestial Packs in the shop are free",
+    "image": "/cards/Astronomer.png",
+    "id": 227
+  },
+  {
+    "name": "Burnt Joker",
+    "effect": "Upgrade the level of the first discarded poker hand each round.Note: If the hand discarded would give a Pair when played, Pair is levelled up, and so on and so forth.",
+    "image": "/cards/Burnt_Joker.png",
+    "id": 228
+  },
+  {
+    "name": "Bootstraps",
+    "effect": "None",
+    "image": "/cards/Bootstraps.png",
+    "id": 229
+  },
+  {
+    "name": "Canio",
+    "effect": "",
+    "image": "/cards/Caino.png",
+    "id": 230
+  },
+  {
+    "name": "Triboulet",
+    "effect": "Played Kings and Queens each give x2 Mult when scoredArtwork: This card is animated, with Triboult hovering just above the blue card face.",
+    "image": "/cards/Triboulet.png",
+    "id": 231
+  },
+  {
+    "name": "Yorick",
+    "effect": "x5 Mult, but alas, only after using 23 discardsArtwork: This card is animated, with Yorick hovering just above the yellow card face.",
+    "image": "/cards/Yorick.png",
+    "id": 232
+  },
+  {
+    "name": "Chicot",
+    "effect": "Disables effect of every Boss BlindArtwork: This card is animated, with Chicot hovering just above the red card face.",
+    "image": "/cards/Chicot.png",
+    "id": 233
+  },
+  {
+    "name": "Perkeo",
+    "effect": "Create a Negative copy of 1 random Consumable card in your possession at the end of the shopArtwork: This card is animated, with Perkeo hovering just above the green card face.",
+    "image": "/cards/Perkeo.png",
+    "id": 234
+  },
+  {
+    "name": "Spades Queen",
+    "effect": "The Queen of Spades",
+    "image": "/cards/spades_queen.png",
+    "id": 235
+  },
+  {
+    "name": "Clubs 2",
+    "effect": "The 2 of Clubs",
+    "image": "/cards/clubs_2.png",
+    "id": 236
+  },
+  {
+    "name": "Clubs 3",
+    "effect": "The 3 of Clubs",
+    "image": "/cards/clubs_3.png",
+    "id": 237
+  },
+  {
+    "name": "Clubs 4",
+    "effect": "The 4 of Clubs",
+    "image": "/cards/clubs_4.png",
+    "id": 238
+  },
+  {
+    "name": "Clubs 5",
+    "effect": "The 5 of Clubs",
+    "image": "/cards/clubs_5.png",
+    "id": 239
+  },
+  {
+    "name": "Clubs 6",
+    "effect": "The 6 of Clubs",
+    "image": "/cards/clubs_6.png",
+    "id": 240
+  },
+  {
+    "name": "Clubs 7",
+    "effect": "The 7 of Clubs",
+    "image": "/cards/clubs_7.png",
+    "id": 241
+  },
+  {
+    "name": "Clubs 8",
+    "effect": "The 8 of Clubs",
+    "image": "/cards/clubs_8.png",
+    "id": 242
+  },
+  {
+    "name": "Clubs 9",
+    "effect": "The 9 of Clubs",
+    "image": "/cards/clubs_9.png",
+    "id": 243
+  },
+  {
+    "name": "Clubs 10",
+    "effect": "The 10 of Clubs",
+    "image": "/cards/clubs_10.png",
+    "id": 244
+  },
+  {
+    "name": "Clubs Ace",
+    "effect": "The Ace of Clubs",
+    "image": "/cards/clubs_ace.png",
+    "id": 245
+  },
+  {
+    "name": "Clubs Jack",
+    "effect": "The Jack of Clubs",
+    "image": "/cards/clubs_jack.png",
+    "id": 246
+  },
+  {
+    "name": "Clubs King",
+    "effect": "The King of Clubs",
+    "image": "/cards/clubs_king.png",
+    "id": 247
+  },
+  {
+    "name": "Clubs Queen",
+    "effect": "The Queen of Clubs",
+    "image": "/cards/clubs_queen.png",
+    "id": 248
+  },
+  {
+    "name": "Diamonds 2",
+    "effect": "The 2 of Diamonds",
+    "image": "/cards/diamonds_2.png",
+    "id": 249
+  },
+  {
+    "name": "Diamonds 3",
+    "effect": "The 3 of Diamonds",
+    "image": "/cards/diamonds_3.png",
+    "id": 250
+  },
+  {
+    "name": "Diamonds 4",
+    "effect": "The 4 of Diamonds",
+    "image": "/cards/diamonds_4.png",
+    "id": 251
+  },
+  {
+    "name": "Diamonds 5",
+    "effect": "The 5 of Diamonds",
+    "image": "/cards/diamonds_5.png",
+    "id": 252
+  },
+  {
+    "name": "Diamonds 6",
+    "effect": "The 6 of Diamonds",
+    "image": "/cards/diamonds_6.png",
+    "id": 253
+  },
+  {
+    "name": "Diamonds 7",
+    "effect": "The 7 of Diamonds",
+    "image": "/cards/diamonds_7.png",
+    "id": 254
+  },
+  {
+    "name": "Diamonds 8",
+    "effect": "The 8 of Diamonds",
+    "image": "/cards/diamonds_8.png",
+    "id": 255
+  },
+  {
+    "name": "Diamonds 9",
+    "effect": "The 9 of Diamonds",
+    "image": "/cards/diamonds_9.png",
+    "id": 256
+  },
+  {
+    "name": "Diamonds 10",
+    "effect": "The 10 of Diamonds",
+    "image": "/cards/diamonds_10.png",
+    "id": 257
+  },
+  {
+    "name": "Diamonds Ace",
+    "effect": "The Ace of Diamonds",
+    "image": "/cards/diamonds_ace.png",
+    "id": 258
+  },
+  {
+    "name": "Diamonds Jack",
+    "effect": "The Jack of Diamonds",
+    "image": "/cards/diamonds_jack.png",
+    "id": 259
+  },
+  {
+    "name": "Diamonds King",
+    "effect": "The King of Diamonds",
+    "image": "/cards/diamonds_king.png",
+    "id": 260
+  },
+  {
+    "name": "Diamonds Queen",
+    "effect": "The Queen of Diamonds",
+    "image": "/cards/diamonds_queen.png",
+    "id": 261
+  },
+  {
+    "name": "Hearts 2",
+    "effect": "The 2 of Hearts",
+    "image": "/cards/hearts_2.png",
+    "id": 262
+  },
+  {
+    "name": "Hearts 3",
+    "effect": "The 3 of Hearts",
+    "image": "/cards/hearts_3.png",
+    "id": 263
+  },
+  {
+    "name": "Hearts 4",
+    "effect": "The 4 of Hearts",
+    "image": "/cards/hearts_4.png",
+    "id": 264
+  },
+  {
+    "name": "Hearts 5",
+    "effect": "The 5 of Hearts",
+    "image": "/cards/hearts_5.png",
+    "id": 265
+  },
+  {
+    "name": "Hearts 6",
+    "effect": "The 6 of Hearts",
+    "image": "/cards/hearts_6.png",
+    "id": 266
+  },
+  {
+    "name": "Hearts 7",
+    "effect": "The 7 of Hearts",
+    "image": "/cards/hearts_7.png",
+    "id": 267
+  },
+  {
+    "name": "Hearts 8",
+    "effect": "The 8 of Hearts",
+    "image": "/cards/hearts_8.png",
+    "id": 268
+  },
+  {
+    "name": "Hearts 9",
+    "effect": "The 9 of Hearts",
+    "image": "/cards/hearts_9.png",
+    "id": 269
+  },
+  {
+    "name": "Hearts 10",
+    "effect": "The 10 of Hearts",
+    "image": "/cards/hearts_10.png",
+    "id": 270
+  },
+  {
+    "name": "Hearts Ace",
+    "effect": "The Ace of Hearts",
+    "image": "/cards/hearts_ace.png",
+    "id": 271
+  },
+  {
+    "name": "Hearts Jack",
+    "effect": "The Jack of Hearts",
+    "image": "/cards/hearts_jack.png",
+    "id": 272
+  },
+  {
+    "name": "Hearts King",
+    "effect": "The King of Hearts",
+    "image": "/cards/hearts_king.png",
+    "id": 273
+  },
+  {
+    "name": "Hearts Queen",
+    "effect": "The Queen of Hearts",
+    "image": "/cards/hearts_queen.png",
+    "id": 274
+  },
+  {
+    "name": "Spades 2",
+    "effect": "The 2 of Spades",
+    "image": "/cards/spades_2.png",
+    "id": 275
+  },
+  {
+    "name": "Spades 3",
+    "effect": "The 3 of Spades",
+    "image": "/cards/spades_3.png",
+    "id": 276
+  },
+  {
+    "name": "Spades 4",
+    "effect": "The 4 of Spades",
+    "image": "/cards/spades_4.png",
+    "id": 277
+  },
+  {
+    "name": "Spades 5",
+    "effect": "The 5 of Spades",
+    "image": "/cards/spades_5.png",
+    "id": 278
+  },
+  {
+    "name": "Spades 6",
+    "effect": "The 6 of Spades",
+    "image": "/cards/spades_6.png",
+    "id": 279
+  },
+  {
+    "name": "Spades 7",
+    "effect": "The 7 of Spades",
+    "image": "/cards/spades_7.png",
+    "id": 280
+  },
+  {
+    "name": "Spades 8",
+    "effect": "The 8 of Spades",
+    "image": "/cards/spades_8.png",
+    "id": 281
+  },
+  {
+    "name": "Spades 9",
+    "effect": "The 9 of Spades",
+    "image": "/cards/spades_9.png",
+    "id": 282
+  },
+  {
+    "name": "Spades 10",
+    "effect": "The 10 of Spades",
+    "image": "/cards/spades_10.png",
+    "id": 283
+  },
+  {
+    "name": "Spades Ace",
+    "effect": "The Ace of Spades",
+    "image": "/cards/spades_ace.png",
+    "id": 284
+  },
+  {
+    "name": "Spades Jack",
+    "effect": "The Jack of Spades",
+    "image": "/cards/spades_jack.png",
+    "id": 285
+  },
+  {
+    "name": "Spades King",
+    "effect": "The King of Spades",
+    "image": "/cards/spades_king.png",
+    "id": 286
+  },
+  {
+    "name": "Uncommon",
+    "effect": "In the next Shop, an Uncommon Joker is guaranteed.",
+    "image": "/cards/Uncommon.png",
+    "id": 287
+  },
+  {
+    "name": "Rare",
+    "effect": "In the next Shop, a Rare Joker is guaranteed.",
+    "image": "/cards/Rare.png",
+    "id": 288
+  },
+  {
+    "name": "Negative",
+    "effect": "The next base edition Joker you find in a Shop becomes Negative (+1 joker slot).",
+    "image": "/cards/Negative.png",
+    "id": 289
+  },
+  {
+    "name": "Foil",
+    "effect": "The next base edition Joker you find in a Shop becomes Foil (+50 Chips).",
+    "image": "/cards/Foil_Tag.png",
+    "id": 290
+  },
+  {
+    "name": "Holographic",
+    "effect": "The next base edition Joker you find in a Shop becomes Holographic (+10 Mult).",
+    "image": "/cards/Holographic_tag.png",
+    "id": 291
+  },
+  {
+    "name": "Polychrome",
+    "effect": "The next base edition Joker you find in a Shop becomes Polychrome (x1.5 Mult).",
+    "image": "/cards/Polychrome_tag.png",
+    "id": 292
+  },
+  {
+    "name": "Investment",
+    "effect": "Gain $15 after defeating the next Boss Blind.",
+    "image": "/cards/Investment_tag.png",
+    "id": 293
+  },
+  {
+    "name": "Voucher",
+    "effect": "Adds a Voucher to the next Shop. If the current voucher hasn't been bought yet, you will have two to choose from.",
+    "image": "/cards/Voucher.png",
+    "id": 294
+  },
+  {
+    "name": "Boss",
+    "effect": "Re-rolls the next Boss Blind.",
+    "image": "/cards/Boss_tag.png",
+    "id": 295
+  },
+  {
+    "name": "Standard",
+    "effect": "Immediately open a free Mega Standard Pack.",
+    "image": "/cards/Standard_tag.png",
+    "id": 296
+  },
+  {
+    "name": "Charm",
+    "effect": "Immediately open a free Mega Arcana Pack.",
+    "image": "/cards/Charm_tag.png",
+    "id": 297
+  },
+  {
+    "name": "Meteor",
+    "effect": "Immediately open a free Mega Celestial Pack.",
+    "image": "/cards/Meteor_tag.png",
+    "id": 298
+  },
+  {
+    "name": "Buffoon",
+    "effect": "Immediately open a free Mega Buffoon Pack.",
+    "image": "/cards/Bufoon_tag.png",
+    "id": 299
+  },
+  {
+    "name": "Handy",
+    "effect": "Gain $1 for each hand played this run.",
+    "image": "/cards/Handy_tag.png",
+    "id": 300
+  },
+  {
+    "name": "Garbage",
+    "effect": "Gain $1 for each unused discard this run.",
+    "image": "/cards/Garbage_tag.png",
+    "id": 301
+  },
+  {
+    "name": "Ethereal",
+    "effect": "Immediately open a free Spectral Pack.",
+    "image": "/cards/Ethereal_tag.png",
+    "id": 302
+  },
+  {
+    "name": "Coupon",
+    "effect": "In the next shop, initial Jokers and Booster Packs are free ($0). Vouchers, rerolls, and Jokers from re-rolls keep their usual cost.",
+    "image": "/cards/Coupon_tag.png",
+    "id": 303
+  },
+  {
+    "name": "Double",
+    "effect": "Gives a copy of the next Tag selected (excluding Double Tags). Each additional Double Tag adds one additional copy of the selected tag.",
+    "image": "/cards/Double_tag.png",
+    "id": 304
+  },
+  {
+    "name": "Juggle",
+    "effect": "#ERROR!",
+    "image": "/cards/Juggle_tag.png",
+    "id": 305
+  },
+  {
+    "name": "D6",
+    "effect": "In the next Shop, re-rolls start at $0 (going up $1 per re-roll as normal).",
+    "image": "/cards/D6_tag.png",
+    "id": 306
+  },
+  {
+    "name": "Top-up",
+    "effect": "Create up to 2 Common Jokers (if you have space).",
+    "image": "/cards/Top-up_tag.png",
+    "id": 307
+  },
+  {
+    "name": "Speed",
+    "effect": "Gives $5 for each Blind you've skipped this run (including the Blind skipped to gain this Tag).",
+    "image": "/cards/Speed_tag.png",
+    "id": 308
+  },
+  {
+    "name": "Orbital",
+    "effect": "Upgrades a Poker Hand by three levels. (The hand is decided by the Tag, not selected by the player.)",
+    "image": "/cards/Orbital_tag.png",
+    "id": 309
+  },
+  {
+    "name": "Economy",
+    "effect": "Doubles your money (adds a maximum of $40).",
+    "image": "/cards/Economy_tag.png",
+    "id": 310
+  },
+  {
+    "name": "Blueprint (Polychrome)",
+    "effect": "",
+    "image": "/cards/Blueprint_Polychrome.png",
+    "id": 311
+  }
+]
